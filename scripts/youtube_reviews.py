@@ -38,6 +38,7 @@ from cvs_radar.youtube_reviews import (  # noqa: E402
 )
 
 API = "https://www.googleapis.com/youtube/v3/"
+MAX_UPLOAD_PAGES = 100  # At most 5,000 uploads per channel, even for a backfill.
 MODEL = os.environ.get("MODEL", "gpt-5.6-luna")
 RUNNER = os.environ.get("RUNNER", str(Path.home() / ".claude/skills/codex-direct/scripts/run-codex.mjs"))
 CACHE = Path(os.environ.get("CACHE", Path.home() / ".cache/cvs-radar/youtube"))
@@ -90,7 +91,7 @@ def new_videos(key: str, seen: set[str], lookback_days: int) -> list[dict]:
     info = api("channels", key, part="contentDetails", id=",".join(channels))
     for channel in info["items"]:
         playlist, token = channel["contentDetails"]["relatedPlaylists"]["uploads"], ""
-        for _ in range(4):  # 200 uploads is far past any lookback window
+        for _ in range(MAX_UPLOAD_PAGES):
             page = api("playlistItems", key, part="snippet", playlistId=playlist, maxResults=50, **({"pageToken": token} if token else {}))
             older = False
             for item in page["items"]:
@@ -105,6 +106,8 @@ def new_videos(key: str, seen: set[str], lookback_days: int) -> list[dict]:
             token = page.get("nextPageToken", "")
             if older or not token:
                 break
+        else:
+            log(f"{channels[channel['id']]}: stopped at the {MAX_UPLOAD_PAGES}-page uploads limit")
     if found:
         details = {}
         for start in range(0, len(found), 50):

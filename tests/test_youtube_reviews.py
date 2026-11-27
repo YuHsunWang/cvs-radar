@@ -1,3 +1,4 @@
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -111,6 +112,43 @@ def test_a_malformed_committed_row_stops_the_build(tmp_path: Path) -> None:
     with pytest.raises(ValueError, match="brand"):
         load_reviews(path)
     assert load_reviews(tmp_path / "missing.csv") == []
+
+
+@pytest.mark.parametrize(("lookback_days", "expected_pages"), [(30, 1), (365, 5)])
+def test_upload_paging_stops_at_the_lookback_window(
+    monkeypatch: pytest.MonkeyPatch, lookback_days: int, expected_pages: int,
+) -> None:
+    import scripts.youtube_reviews as yt
+
+    now = datetime.now(timezone.utc)
+    requested_pages = []
+
+    def fake_api(endpoint: str, _key: str, **params) -> dict:
+        if endpoint == "channels":
+            return {"items": [{"id": "channel", "contentDetails": {"relatedPlaylists": {"uploads": "uploads"}}}]}
+        if endpoint == "playlistItems":
+            page = int(params.get("pageToken", "1"))
+            requested_pages.append(page)
+            ages = {1: [1, 31], 2: [60], 3: [90], 4: [180], 5: [350, 366]}
+            return {
+                "items": [{"snippet": {
+                    "publishedAt": (now - timedelta(days=age)).isoformat(),
+                    "resourceId": {"videoId": str(age)}, "title": "超商新品試吃",
+                }} for age in ages[page]],
+                "nextPageToken": str(page + 1),
+            }
+        assert endpoint == "videos"
+        return {"items": [{"id": video_id, "contentDetails": {"duration": "PT5M"}}
+                          for video_id in params["id"].split(",")]}
+
+    monkeypatch.setattr(yt, "YOUTUBE", {"channels": [{"id": "channel", "name": "Channel"}]})
+    monkeypatch.setattr(yt, "api", fake_api)
+    videos = yt.new_videos("key", {"60"}, lookback_days)
+
+    assert requested_pages == list(range(1, expected_pages + 1))
+    assert [video["video_id"] for video in videos] == (
+        ["1"] if lookback_days == 30 else ["350", "180", "90", "31", "1"]
+    )
 
 
 def vtt(cues: list[tuple[int, str]]) -> str:
