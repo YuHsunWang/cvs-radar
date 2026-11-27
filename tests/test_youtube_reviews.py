@@ -171,6 +171,16 @@ def test_prices_on_their_own_caption_line_survive_but_cue_ids_do_not() -> None:
     assert vtt_lines(text) == ["0:05 這個售價 49", "0:07 8"]
 
 
+def test_a_web_checked_name_replaces_the_misheard_one_only_if_it_passes_row_checks() -> None:
+    """Misheard names split one product into two cards; a bad 'fix' must not slip past the row checks."""
+    from scripts.youtube_reviews import apply_name_fix
+
+    heard = row(product_name="金蝦醬牛豚雙賞飯")
+    assert apply_name_fix(heard, {"name": "金沙醬牛豚雙饗飯"}, 1064)["product_name"] == "金沙醬牛豚雙饗飯"
+    assert apply_name_fix(heard, {"name": "金" * 31}, 1064)["product_name"] == "金蝦醬牛豚雙賞飯"
+    assert apply_name_fix(heard, {}, 1064)["product_name"] == "金蝦醬牛豚雙賞飯"
+
+
 def test_a_stalled_caption_download_falls_back_to_whisper(monkeypatch: pytest.MonkeyPatch) -> None:
     """A timeout must not mark the video failed; the audio path should still run."""
     import subprocess

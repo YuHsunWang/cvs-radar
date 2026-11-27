@@ -21,4 +21,15 @@ one object per extracted row, `{"index": <0-based>, "keep": true|false,
 - `brand` matches what the video says.
 </keep_only_if_all_true>
 
+<product_name_check>
+Speech recognition mishears product names. For each row you keep whose
+`product_name` is not a line in `official.txt` or `candidates.txt` (compare
+the part after `::`), search the web for the brand plus the name. If a
+reliable source — the store's site, a news item, or a post showing the
+package — gives this product's package name and it differs, add
+`"name": "<package name>"` and `"name_source": "<URL>"` to that row's object.
+Only for the same product (same brand, main ingredients and flavour); when
+unsure, add nothing. At most 30 characters, no price or brand prefix.
+</product_name_check>
+
 Write only that file.
