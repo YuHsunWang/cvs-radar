@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:57:49+08:00",
+  "generatedAt": "2026-11-30T02:22:31+08:00",
   "siteBuiltAt": "2026-08-25T01:15:01.401105+00:00",
   "products": [
     {
@@ -34728,6 +34728,49 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::玫瑰豉油雞",
+      "brand": "7-11",
+      "productName": "玫瑰豉油雞",
+      "price": 99,
+      "category": "鹹食",
+      "fairScore": 59,
+      "recommendationScore": 65,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 6,
+      "rawComments": 11,
+      "eligibleComments": 6,
+      "uniqueEligibleCommenters": 6,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 71,
+      "neutralPct": 0,
+      "negativePct": 29,
+      "likes": [
+        "筍絲好吃，特價買划算"
+      ],
+      "cautions": [
+        "花椰菜微波後偏軟爛"
+      ],
+      "excerpt": "油雞軟嫩無骨，豆豉搭配佳但份量偏少",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1746795112.A.A42.html"
+      ],
+      "latestDate": "2025-05-09",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.imgur.com/5MN0qNI.jpeg",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1746795112.A.A42.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::酷聖霜栗子提拉米蘇",
       "brand": "7-11",
       "productName": "酷聖霜栗子提拉米蘇",
@@ -35096,43 +35139,48 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::玫瑰豉油雞",
+      "id": "7-11::黑金雙醬辣雞刈包",
       "brand": "7-11",
-      "productName": "玫瑰豉油雞",
-      "price": 99,
+      "productName": "黑金雙醬辣雞刈包",
+      "price": 57,
       "category": "鹹食",
       "fairScore": 59,
       "recommendationScore": 65,
       "consensus": "褒貶不一",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 6,
-      "rawComments": 11,
-      "eligibleComments": 6,
-      "uniqueEligibleCommenters": 6,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 71,
-      "neutralPct": 0,
-      "negativePct": 29,
+      "confidence": "高",
+      "nPosts": 2,
+      "nComments": 26,
+      "rawComments": 35,
+      "eligibleComments": 29,
+      "uniqueEligibleCommenters": 26,
+      "independentThreads": 2,
+      "volumeLevel": "充足",
+      "positivePct": 57,
+      "neutralPct": 18,
+      "negativePct": 25,
       "likes": [
-        "筍絲好吃，特價買划算"
+        "辣度不高，配酸黃瓜醬很搭",
+        "部分炸雞仍酥脆，醬料足",
+        "口味好吃，但整體偏油"
       ],
       "cautions": [
-        "花椰菜微波後偏軟爛"
+        "一個就有667大卡",
+        "油耗味重，吃起來難吃",
+        "含竹炭粉，吃後排便會變黑"
       ],
-      "excerpt": "油雞軟嫩無骨，豆豉搭配佳但份量偏少",
+      "excerpt": "重口味好吃，雞腿排厚微辣，價格偏貴；芥末香、起司濃，炸雞有份量但偏軟",
       "reviewProvisional": false,
       "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1746795112.A.A42.html"
+        "https://www.ptt.cc/bbs/CVS/M.1792243643.A.F54.html",
+        "https://www.ptt.cc/bbs/CVS/M.1795586619.A.449.html"
       ],
-      "latestDate": "2025-05-09",
+      "latestDate": "2026-11-25",
       "youtube": [],
       "kcal": null,
       "nutrition": null,
       "image": {
-        "imageUrl": "https://i.imgur.com/5MN0qNI.jpeg",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1746795112.A.A42.html",
+        "imageUrl": "https://i.imgur.com/XU1X8NE.jpeg",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1792243643.A.F54.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -36493,54 +36541,6 @@
       "image": {
         "imageUrl": "https://i.imgur.com/jSX2DEL.jpeg",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1724300629.A.97C.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::黑金雙醬辣雞刈包",
-      "brand": "7-11",
-      "productName": "黑金雙醬辣雞刈包",
-      "price": 57,
-      "category": "鹹食",
-      "fairScore": 59,
-      "recommendationScore": 64,
-      "consensus": "褒貶不一",
-      "confidence": "高",
-      "nPosts": 2,
-      "nComments": 25,
-      "rawComments": 34,
-      "eligibleComments": 28,
-      "uniqueEligibleCommenters": 25,
-      "independentThreads": 2,
-      "volumeLevel": "充足",
-      "positivePct": 55,
-      "neutralPct": 18,
-      "negativePct": 27,
-      "likes": [
-        "辣度低，配酸黃瓜醬很搭",
-        "部分口感會脆，醬料夠搭",
-        "黑色刈包皮很特別"
-      ],
-      "cautions": [
-        "吃起來很油",
-        "等特價時才會考慮",
-        "含竹炭粉，排便會變黑"
-      ],
-      "excerpt": "重口味好吃，雞腿排厚微辣，價格偏貴；芥末香、起司濃，炸雞有份量但偏軟",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1792243643.A.F54.html",
-        "https://www.ptt.cc/bbs/CVS/M.1795586619.A.449.html"
-      ],
-      "latestDate": "2026-11-25",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.imgur.com/XU1X8NE.jpeg",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1792243643.A.F54.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -43255,6 +43255,59 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::抹茶紅豆奶霜鬆餅",
+      "brand": "7-11",
+      "productName": "抹茶紅豆奶霜鬆餅",
+      "price": 42,
+      "category": "甜點",
+      "fairScore": 56,
+      "recommendationScore": null,
+      "consensus": "褒貶不一",
+      "confidence": "低",
+      "nPosts": 2,
+      "nComments": 3,
+      "rawComments": 8,
+      "eligibleComments": 3,
+      "uniqueEligibleCommenters": 3,
+      "independentThreads": 2,
+      "volumeLevel": "中等",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [
+        "奶霜帶來滑順口感",
+        "份量不少，適合當點心"
+      ],
+      "cautions": [
+        "抹茶味不明顯"
+      ],
+      "excerpt": "紅豆集中中間，奶霜滑順，整體口感合拍；抹茶味低、紅豆餡少，口感偏乾",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1774182598.A.2D2.html",
+        "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html"
+      ],
+      "latestDate": "2026-07-07",
+      "youtube": [
+        {
+          "channel": "prettyhappyfatty",
+          "summary": "鬆餅偏乾，抹茶與奶霜不明顯，紅豆味較突出",
+          "score": "4/10",
+          "url": "https://www.youtube.com/watch?v=jWMjc588GqU&t=21s",
+          "date": "2026-04-05"
+        }
+      ],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/899480906958131034.jpg",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::茅根涼茶",
       "brand": "7-11",
       "productName": "茅根涼茶",
@@ -43520,59 +43573,6 @@
       "image": {
         "imageUrl": "https://i.imgur.com/p3VpS3c.jpeg",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1772633676.A.12D.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::抹茶紅豆奶霜鬆餅",
-      "brand": "7-11",
-      "productName": "抹茶紅豆奶霜鬆餅",
-      "price": 42,
-      "category": "甜點",
-      "fairScore": 56,
-      "recommendationScore": null,
-      "consensus": "褒貶不一",
-      "confidence": "低",
-      "nPosts": 2,
-      "nComments": 3,
-      "rawComments": 8,
-      "eligibleComments": 3,
-      "uniqueEligibleCommenters": 3,
-      "independentThreads": 2,
-      "volumeLevel": "中等",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [
-        "奶霜帶來滑順口感",
-        "份量不少，適合當點心"
-      ],
-      "cautions": [
-        "抹茶味不明顯"
-      ],
-      "excerpt": "紅豆集中中間，奶霜滑順，整體口感合拍；抹茶味低、紅豆餡少，口感偏乾",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1774182598.A.2D2.html",
-        "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html"
-      ],
-      "latestDate": "2026-07-07",
-      "youtube": [
-        {
-          "channel": "prettyhappyfatty",
-          "summary": "鬆餅偏乾，抹茶與奶霜不明顯，紅豆味較突出",
-          "score": "4/10",
-          "url": "https://www.youtube.com/watch?v=jWMjc588GqU&t=21s",
-          "date": "2026-04-05"
-        }
-      ],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/899480906958131034.jpg",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -45266,6 +45266,45 @@
         "sourceKind": "ptt",
         "rotate": 0
       },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::北港蔡三代筒仔米糕",
+      "brand": "7-11",
+      "productName": "北港蔡三代筒仔米糕",
+      "price": 59,
+      "category": "便當",
+      "fairScore": 55,
+      "recommendationScore": 58,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 4,
+      "rawComments": 6,
+      "eligibleComments": 4,
+      "uniqueEligibleCommenters": 4,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 41,
+      "neutralPct": 59,
+      "negativePct": 0,
+      "likes": [
+        "筒仔米糕吃起來軟糯又香",
+        "甜辣醬更開胃，加肉鬆增添酥脆"
+      ],
+      "cautions": [
+        "微波版與店家有落差，較建議吃店家"
+      ],
+      "excerpt": "口感軟糯香，甜辣醬更開胃，微波版與店家有落差",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795920821.A.0D6.html"
+      ],
+      "latestDate": "2026-11-29",
+      "youtube": [],
+      "kcal": 100,
+      "nutrition": null,
+      "image": null,
       "vegetarian": null
     },
     {
@@ -75396,6 +75435,47 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::可樂果濃厚臭豆腐",
+      "brand": "7-11",
+      "productName": "可樂果濃厚臭豆腐",
+      "price": 35,
+      "category": "零食",
+      "fairScore": 39,
+      "recommendationScore": 32,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 18,
+      "rawComments": 23,
+      "eligibleComments": 18,
+      "uniqueEligibleCommenters": 18,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 15,
+      "neutralPct": 16,
+      "negativePct": 69,
+      "likes": [],
+      "cautions": [
+        "臭豆腐味淡，偏辣且普通"
+      ],
+      "excerpt": "臭豆腐味淡，不嗆不臭，吃不出臭豆腐感",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html"
+      ],
+      "latestDate": "2026-04-06",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://l.urusai.cc/rpSYH.jpg",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::搖搖沙拉燻腸紅醬",
       "brand": "7-11",
       "productName": "搖搖沙拉燻腸紅醬",
@@ -75564,47 +75644,6 @@
       "image": {
         "imageUrl": "https://i.imgur.com/B3tqJJ6.jpg",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1760590973.A.483.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::可樂果濃厚臭豆腐",
-      "brand": "7-11",
-      "productName": "可樂果濃厚臭豆腐",
-      "price": 35,
-      "category": "零食",
-      "fairScore": 39,
-      "recommendationScore": 31,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 18,
-      "rawComments": 23,
-      "eligibleComments": 18,
-      "uniqueEligibleCommenters": 18,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 15,
-      "neutralPct": 16,
-      "negativePct": 69,
-      "likes": [],
-      "cautions": [
-        "臭豆腐味淡，偏辣且普通"
-      ],
-      "excerpt": "臭豆腐味淡，不嗆不臭，吃不出臭豆腐感",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html"
-      ],
-      "latestDate": "2026-04-06",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://l.urusai.cc/rpSYH.jpg",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -85196,6 +85235,49 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::21plus好食蛋白飯糰拌拌餐",
+      "brand": "7-11",
+      "productName": "21plus好食蛋白飯糰拌拌餐",
+      "price": 99,
+      "category": "便當",
+      "fairScore": 29,
+      "recommendationScore": 15,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 24,
+      "rawComments": 32,
+      "eligibleComments": 25,
+      "uniqueEligibleCommenters": 24,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 4,
+      "neutralPct": 16,
+      "negativePct": 80,
+      "likes": [],
+      "cautions": [
+        "連青花菜都沒有",
+        "份量少，價格偏高",
+        "分開裝，需自行攪拌"
+      ],
+      "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
+      ],
+      "latestDate": "2026-11-27",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.mopix.cc/eMb1X3.jpg",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::優果甜坊頌丹樂泰奶布丁",
       "brand": "7-11",
       "productName": "優果甜坊頌丹樂泰奶布丁",
@@ -85446,49 +85528,6 @@
       "image": {
         "imageUrl": "https://i.imgur.com/ZKurfTj.jpg",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1718867238.A.F05.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::21plus好食蛋白飯糰拌拌餐",
-      "brand": "7-11",
-      "productName": "21plus好食蛋白飯糰拌拌餐",
-      "price": 99,
-      "category": "便當",
-      "fairScore": 29,
-      "recommendationScore": 14,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 21,
-      "rawComments": 28,
-      "eligibleComments": 22,
-      "uniqueEligibleCommenters": 21,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 5,
-      "neutralPct": 13,
-      "negativePct": 82,
-      "likes": [],
-      "cautions": [
-        "餐點沒有蔬菜",
-        "份量與價格不成比例",
-        "價格貴且缺乏營養"
-      ],
-      "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
-      ],
-      "latestDate": "2026-11-27",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.mopix.cc/eMb1X3.jpg",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -93614,6 +93653,47 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::北港蔡三代的蒸蛋湯",
+      "brand": "7-11",
+      "productName": "北港蔡三代的蒸蛋湯",
+      "price": 59,
+      "category": "便當",
+      "fairScore": 68,
+      "recommendationScore": null,
+      "consensus": "資料不足",
+      "confidence": "低",
+      "nPosts": 1,
+      "nComments": 1,
+      "rawComments": 4,
+      "eligibleComments": 1,
+      "uniqueEligibleCommenters": 1,
+      "independentThreads": 1,
+      "volumeLevel": "不足",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [
+        "拿來泡飯吃不錯"
+      ],
+      "cautions": [],
+      "excerpt": "湯頭似蔥大骨湯，蒸蛋口感好且份量足",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795868768.A.6FC.html"
+      ],
+      "latestDate": "2026-11-28",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/M0APFFc.jpg",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795868768.A.6FC.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::泰青農場香脆米餅麻辣味",
       "brand": "7-11",
       "productName": "泰青農場香脆米餅麻辣味",
@@ -96998,47 +97078,6 @@
       "image": {
         "imageUrl": "https://i.imgur.com/UL4kesM.jpeg",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1748789255.A.E62.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::北港蔡三代的蒸蛋湯",
-      "brand": "7-11",
-      "productName": "北港蔡三代的蒸蛋湯",
-      "price": 59,
-      "category": "便當",
-      "fairScore": 65,
-      "recommendationScore": null,
-      "consensus": "資料不足",
-      "confidence": "低",
-      "nPosts": 1,
-      "nComments": 0,
-      "rawComments": 1,
-      "eligibleComments": 0,
-      "uniqueEligibleCommenters": 0,
-      "independentThreads": 1,
-      "volumeLevel": "不足",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [
-        "拌入紫米可做成泡飯"
-      ],
-      "cautions": [],
-      "excerpt": "湯頭似蔥大骨湯，蒸蛋口感好且份量足",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795868768.A.6FC.html"
-      ],
-      "latestDate": "2026-11-28",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/M0APFFc.jpg",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795868768.A.6FC.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
