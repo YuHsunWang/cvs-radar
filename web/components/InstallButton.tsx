@@ -24,6 +24,7 @@ function currentPlatform(): InstallPlatform {
 export default function InstallButton() {
   const [platform, setPlatform] = useState<InstallPlatform>('installed')
   const dialog = useRef<HTMLDialogElement>(null)
+  const demo = useRef<HTMLVideoElement>(null)
 
   useEffect(() => {
     setPlatform(currentPlatform())
@@ -46,6 +47,7 @@ export default function InstallButton() {
     }
     trackInstallPrompt(platform)
     dialog.current?.showModal()
+    demo.current?.play().catch(() => {}) // muted inline video; a refusal (e.g. Low Power Mode) just leaves it paused
   }
 
   return (
@@ -53,7 +55,7 @@ export default function InstallButton() {
       <button type="button" className="sl-theme-toggle sl-a2hs-btn" onClick={onClick} aria-label="加到手機桌面">
         <SquarePlus size={18} aria-hidden="true" />
       </button>
-      <dialog ref={dialog} className="sl-a2hs-dialog" aria-labelledby="sl-a2hs-title" onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}>
+      <dialog ref={dialog} className="sl-a2hs-dialog" aria-labelledby="sl-a2hs-title" onClose={() => demo.current?.pause()} onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}>
         <div className="sl-a2hs-body">
           <button type="button" className="sl-a2hs-close" onClick={() => dialog.current?.close()} aria-label="關閉">
             <X size={18} aria-hidden="true" />
@@ -61,14 +63,19 @@ export default function InstallButton() {
           <h2 id="sl-a2hs-title">加到手機桌面</h2>
           {platform === 'ios' ? (
             <>
-              {/* Recorded in iPhone Chrome; contacts and home screen left out. Loads only once the dialog opens. */}
-              <img
+              {/* Recorded in iPhone Chrome; contacts and home screen left out. MP4 so steps crossfade
+                  at 30 fps (the GIF this replaced hard-cut and felt laggy). Loads only once the dialog opens. */}
+              <video
+                ref={demo}
                 className="sl-a2hs-demo"
-                src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/a2hs-ios.gif`}
-                alt="示範：點分享、點加入主畫面、點加入，桌面就多了超商雷達"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/a2hs-ios.mp4`}
+                aria-label="示範：點分享、點加入主畫面、點加入，桌面就多了超商雷達"
                 width={300}
                 height={652}
-                loading="lazy"
+                preload="none"
+                muted
+                loop
+                playsInline
               />
             <ol>
               <li>點瀏覽器的「分享」按鈕（方框加向上箭頭；Safari 在畫面下方，Chrome 在網址列右邊）</li>
