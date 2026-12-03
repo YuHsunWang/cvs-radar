@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:28:10+08:00",
+  "generatedAt": "2026-12-04T02:32:25+08:00",
   "siteBuiltAt": "2026-08-25T01:15:01.401105+00:00",
   "products": [
     {
@@ -4786,49 +4786,12 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::雪樹伏特加",
-      "brand": "7-11",
-      "productName": "雪樹伏特加",
-      "price": 79,
-      "category": "飲料",
-      "fairScore": 74,
-      "recommendationScore": 91,
-      "consensus": "一致好評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 6,
-      "rawComments": 7,
-      "eligibleComments": 6,
-      "uniqueEligibleCommenters": 6,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 86,
-      "neutralPct": 14,
-      "negativePct": 0,
-      "likes": [
-        "雪樹凍飲評價極高，可搭柳澄汁或蔓越莓汁",
-        "雪樹是我最喜歡的酒之一"
-      ],
-      "cautions": [],
-      "excerpt": "瓶身很美，加冰塊配可樂好喝",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795706926.A.541.html"
-      ],
-      "latestDate": "2026-11-26",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": null,
-      "vegetarian": null
-    },
-    {
       "id": "7-11::泰式打拋豬肉飯",
       "brand": "7-11",
       "productName": "泰式打拋豬肉飯",
       "price": 89,
       "category": "便當",
-      "fairScore": 56,
+      "fairScore": 57,
       "recommendationScore": 61,
       "consensus": "評價兩極",
       "confidence": "高",
@@ -5171,6 +5134,43 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::雪樹伏特加",
+      "brand": "7-11",
+      "productName": "雪樹伏特加",
+      "price": 79,
+      "category": "飲料",
+      "fairScore": 74,
+      "recommendationScore": 91,
+      "consensus": "一致好評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 7,
+      "rawComments": 8,
+      "eligibleComments": 7,
+      "uniqueEligibleCommenters": 7,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 87,
+      "neutralPct": 13,
+      "negativePct": 0,
+      "likes": [
+        "雪樹凍飲很出色，可搭柳橙汁或蔓越莓汁",
+        "瓶身外型好看"
+      ],
+      "cautions": [],
+      "excerpt": "瓶身很美，加冰塊配可樂好喝",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795706926.A.541.html"
+      ],
+      "latestDate": "2026-11-26",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": null,
+      "vegetarian": null
+    },
+    {
       "id": "全家::爆餡藍莓餐包",
       "brand": "全家",
       "productName": "爆餡藍莓餐包",
@@ -5219,6 +5219,47 @@
         "sourceKind": "ptt",
         "rotate": 0
       },
+      "vegetarian": null
+    },
+    {
+      "id": "全家::ace斑斑水果條黑醋栗奇亞籽",
+      "brand": "全家",
+      "productName": "ace斑斑水果條黑醋栗奇亞籽",
+      "price": 79,
+      "category": "零食",
+      "fairScore": 74,
+      "recommendationScore": 90,
+      "consensus": "一致好評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 5,
+      "rawComments": 6,
+      "eligibleComments": 5,
+      "uniqueEligibleCommenters": 5,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 83,
+      "neutralPct": 17,
+      "negativePct": 0,
+      "likes": [
+        "不吃甜的人也能嚼到甜味",
+        "大人也愛吃，開封很快吃完",
+        "很喜歡，還想要更多口味"
+      ],
+      "cautions": [
+        "覺得不好吃，買了很浪費",
+        "份量不多，卻吃了幾天還沒完"
+      ],
+      "excerpt": "不好吃，份量少卻吃不完，健康訴求不討喜",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1764583564.A.EE6.html"
+      ],
+      "latestDate": "2025-12-01",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": null,
       "vegetarian": null
     },
     {
@@ -5443,47 +5484,6 @@
         "sourceKind": "official_retailer",
         "rotate": 0
       },
-      "vegetarian": null
-    },
-    {
-      "id": "全家::ace斑斑水果條黑醋栗奇亞籽",
-      "brand": "全家",
-      "productName": "ace斑斑水果條黑醋栗奇亞籽",
-      "price": 79,
-      "category": "零食",
-      "fairScore": 74,
-      "recommendationScore": 90,
-      "consensus": "一致好評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 5,
-      "rawComments": 6,
-      "eligibleComments": 5,
-      "uniqueEligibleCommenters": 5,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 83,
-      "neutralPct": 17,
-      "negativePct": 0,
-      "likes": [
-        "不吃甜的人也能嚼到甜味",
-        "大人也愛吃，開封很快吃完",
-        "很喜歡，還想要更多口味"
-      ],
-      "cautions": [
-        "覺得不好吃，買了很浪費",
-        "份量不多，卻吃了幾天還沒完"
-      ],
-      "excerpt": "不好吃，份量少卻吃不完，健康訴求不討喜",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1764583564.A.EE6.html"
-      ],
-      "latestDate": "2025-12-01",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": null,
       "vegetarian": null
     },
     {
@@ -35734,6 +35734,52 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::巧克力麻糬麵包",
+      "brand": "7-11",
+      "productName": "巧克力麻糬麵包",
+      "price": 45,
+      "category": "麵包",
+      "fairScore": 60,
+      "recommendationScore": null,
+      "consensus": "褒貶不一",
+      "confidence": "低",
+      "nPosts": 1,
+      "nComments": 3,
+      "rawComments": 5,
+      "eligibleComments": 3,
+      "uniqueEligibleCommenters": 3,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [
+        "外觀圓長，有歐包感",
+        "中間單吃很過癮"
+      ],
+      "cautions": [
+        "不喜歡沒料的邊邊",
+        "麻糬熱量偏高"
+      ],
+      "excerpt": "巧克力醬和麻糬，邊角較孤單",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795838441.A.30E.html"
+      ],
+      "latestDate": "2026-11-28",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/954562733275891572.jpg",
+        "localSrc": "images/890834cba5f4dba7.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795838441.A.30E.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "全家::阿芙佳朵焙茶霜淇淋",
       "brand": "全家",
       "productName": "阿芙佳朵焙茶霜淇淋",
@@ -38973,58 +39019,6 @@
         "localSrc": "images/8b2d4f7a231b95ea.webp",
         "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/0566572",
         "sourceKind": "official_retailer",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::北港蔡三代筒仔米糕",
-      "brand": "7-11",
-      "productName": "北港蔡三代筒仔米糕",
-      "price": 59,
-      "category": "便當",
-      "fairScore": 58,
-      "recommendationScore": 64,
-      "consensus": "褒貶不一",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 10,
-      "rawComments": 23,
-      "eligibleComments": 11,
-      "uniqueEligibleCommenters": 10,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 46,
-      "neutralPct": 38,
-      "negativePct": 16,
-      "likes": [
-        "筒仔米糕吃起來軟糯又香"
-      ],
-      "cautions": [
-        "微波版與店家成品有落差"
-      ],
-      "excerpt": "口感軟糯香，甜辣醬更開胃，微波版與店家有落差",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795920821.A.0D6.html"
-      ],
-      "latestDate": "2026-11-29",
-      "youtube": [
-        {
-          "channel": "prettyhappyfatty",
-          "summary": "米糕濕潤軟糯、辣醬對味，但配料少、肉燥太碎",
-          "score": "5.5/10",
-          "url": "https://www.youtube.com/watch?v=SUAWUP0rrQ4&t=110s",
-          "date": "2026-11-28"
-        }
-      ],
-      "kcal": 100,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/XpcAFiv.jpg",
-        "localSrc": "images/2339c1d5d5f39984.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795920821.A.0D6.html",
-        "sourceKind": "ptt",
         "rotate": 0
       },
       "vegetarian": null
@@ -43348,50 +43342,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::巧克力麻糬麵包",
-      "brand": "7-11",
-      "productName": "巧克力麻糬麵包",
-      "price": 45,
-      "category": "麵包",
-      "fairScore": 57,
-      "recommendationScore": null,
-      "consensus": "褒貶不一",
-      "confidence": "低",
-      "nPosts": 1,
-      "nComments": 2,
-      "rawComments": 4,
-      "eligibleComments": 2,
-      "uniqueEligibleCommenters": 2,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [
-        "看起來很有食慾"
-      ],
-      "cautions": [
-        "邊邊角角沒有餡料"
-      ],
-      "excerpt": "巧克力醬和麻糬，邊角較孤單",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795838441.A.30E.html"
-      ],
-      "latestDate": "2026-11-28",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/954562733275891572.jpg",
-        "localSrc": "images/890834cba5f4dba7.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795838441.A.30E.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::KIRIN啤酒",
       "brand": "7-11",
       "productName": "KIRIN啤酒",
@@ -44620,6 +44570,58 @@
         "localSrc": "images/f3806098d33175df.webp",
         "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/1406553",
         "sourceKind": "official_retailer",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::北港蔡三代筒仔米糕",
+      "brand": "7-11",
+      "productName": "北港蔡三代筒仔米糕",
+      "price": 59,
+      "category": "便當",
+      "fairScore": 56,
+      "recommendationScore": 60,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 12,
+      "rawComments": 25,
+      "eligibleComments": 13,
+      "uniqueEligibleCommenters": 12,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 39,
+      "neutralPct": 39,
+      "negativePct": 22,
+      "likes": [
+        "吃了能解饞"
+      ],
+      "cautions": [
+        "微波版與店家版本有落差"
+      ],
+      "excerpt": "口感軟糯香，甜辣醬更開胃，微波版與店家有落差",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795920821.A.0D6.html"
+      ],
+      "latestDate": "2026-11-29",
+      "youtube": [
+        {
+          "channel": "prettyhappyfatty",
+          "summary": "米糕濕潤軟糯、辣醬對味，但配料少、肉燥太碎",
+          "score": "5.5/10",
+          "url": "https://www.youtube.com/watch?v=SUAWUP0rrQ4&t=110s",
+          "date": "2026-11-28"
+        }
+      ],
+      "kcal": 100,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/XpcAFiv.jpg",
+        "localSrc": "images/2339c1d5d5f39984.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795920821.A.0D6.html",
+        "sourceKind": "ptt",
         "rotate": 0
       },
       "vegetarian": null
@@ -47144,75 +47146,6 @@
       "vegetarian": null
     },
     {
-      "id": "全家::詹姆士香蒜胡椒肉骨茶泡麵",
-      "brand": "全家",
-      "productName": "詹姆士香蒜胡椒肉骨茶泡麵",
-      "price": 79,
-      "category": "泡麵",
-      "fairScore": 55,
-      "recommendationScore": 59,
-      "consensus": "褒貶不一",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 24,
-      "rawComments": 32,
-      "eligibleComments": 25,
-      "uniqueEligibleCommenters": 24,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 48,
-      "neutralPct": 28,
-      "negativePct": 24,
-      "likes": [
-        "白湯風格，個人喜歡",
-        "泡麵麵體也好吃",
-        "胡椒粉減半後仍好吃"
-      ],
-      "cautions": [
-        "蒜味很重，吃過一次不回購",
-        "幾乎就是胡椒粉湯"
-      ],
-      "excerpt": "很鹹、蒜胡椒味重，吃不出肉骨茶味",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1781877949.A.479.html"
-      ],
-      "latestDate": "2026-06-19",
-      "youtube": [
-        {
-          "channel": "詹姆士",
-          "summary": "胡椒蒜味濃郁，蒜頭可直接吃，拌飯很棒又暖身",
-          "score": null,
-          "url": "https://www.youtube.com/watch?v=6LS-cQPPRNI&t=113s",
-          "date": "2025-11-18"
-        }
-      ],
-      "kcal": 495,
-      "nutrition": {
-        "servingSize": "177 公克",
-        "packageServings": 1.0,
-        "servings": 1,
-        "perServing": {
-          "kcal": 495.0,
-          "protein": 18.8,
-          "fat": 20.2,
-          "saturatedFat": 9.6,
-          "transFat": 0.0,
-          "carbohydrate": 59.6,
-          "sugar": 2.8,
-          "sodium": 2343.0
-        }
-      },
-      "image": {
-        "imageUrl": "https://foodsafety.family.com.tw/product_img/003004.1237627.jpg",
-        "localSrc": "images/95b26cb3a1d14efe.webp",
-        "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/1237627",
-        "sourceKind": "official_retailer",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::冰米麻糬伯爵茶拿鐵",
       "brand": "7-11",
       "productName": "冰米麻糬伯爵茶拿鐵",
@@ -47536,6 +47469,75 @@
         "localSrc": "images/f79ee64d76c93566.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1774070889.A.B77.html",
         "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "全家::詹姆士香蒜胡椒肉骨茶泡麵",
+      "brand": "全家",
+      "productName": "詹姆士香蒜胡椒肉骨茶泡麵",
+      "price": 79,
+      "category": "泡麵",
+      "fairScore": 55,
+      "recommendationScore": 59,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 24,
+      "rawComments": 32,
+      "eligibleComments": 25,
+      "uniqueEligibleCommenters": 24,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 47,
+      "neutralPct": 29,
+      "negativePct": 24,
+      "likes": [
+        "白湯風格，個人喜歡",
+        "泡麵麵體也好吃",
+        "胡椒粉減半後仍好吃"
+      ],
+      "cautions": [
+        "蒜味很重，吃過一次不回購",
+        "幾乎就是胡椒粉湯"
+      ],
+      "excerpt": "很鹹、蒜胡椒味重，吃不出肉骨茶味",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1781877949.A.479.html"
+      ],
+      "latestDate": "2026-06-19",
+      "youtube": [
+        {
+          "channel": "詹姆士",
+          "summary": "胡椒蒜味濃郁，蒜頭可直接吃，拌飯很棒又暖身",
+          "score": null,
+          "url": "https://www.youtube.com/watch?v=6LS-cQPPRNI&t=113s",
+          "date": "2025-11-18"
+        }
+      ],
+      "kcal": 495,
+      "nutrition": {
+        "servingSize": "177 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 495.0,
+          "protein": 18.8,
+          "fat": 20.2,
+          "saturatedFat": 9.6,
+          "transFat": 0.0,
+          "carbohydrate": 59.6,
+          "sugar": 2.8,
+          "sodium": 2343.0
+        }
+      },
+      "image": {
+        "imageUrl": "https://foodsafety.family.com.tw/product_img/003004.1237627.jpg",
+        "localSrc": "images/95b26cb3a1d14efe.webp",
+        "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/1237627",
+        "sourceKind": "official_retailer",
         "rotate": 0
       },
       "vegetarian": null
@@ -48270,6 +48272,51 @@
         "imageUrl": "https://i.meee.com.tw/evxoEbS.jpg",
         "localSrc": "images/89053fb14598ff3a.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1770810259.A.B41.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::星宇航空香蒜蝦墨魚麵",
+      "brand": "7-11",
+      "productName": "星宇航空香蒜蝦墨魚麵",
+      "price": 139,
+      "category": "泡麵",
+      "fairScore": 55,
+      "recommendationScore": 58,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 6,
+      "rawComments": 6,
+      "eligibleComments": 6,
+      "uniqueEligibleCommenters": 6,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 40,
+      "neutralPct": 14,
+      "negativePct": 46,
+      "likes": [
+        "蒜香微辣、麵有咬勁，蝦仁十隻",
+        "蝦子新鮮又脆"
+      ],
+      "cautions": [
+        "價格稍貴"
+      ],
+      "excerpt": "蒜香微辣開胃，麵條有咬勁，蝦仁新鮮脆",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795869906.A.ED5.html"
+      ],
+      "latestDate": "2026-11-28",
+      "youtube": [],
+      "kcal": 453,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/fcy0WQe.jpg",
+        "localSrc": "images/716e1450c79db75f.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795869906.A.ED5.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -51155,55 +51202,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::涓豆腐泡菜冬粉",
-      "brand": "7-11",
-      "productName": "涓豆腐泡菜冬粉",
-      "price": 65,
-      "category": "便當",
-      "fairScore": 54,
-      "recommendationScore": 56,
-      "consensus": "褒貶不一",
-      "confidence": "高",
-      "nPosts": 2,
-      "nComments": 20,
-      "rawComments": 26,
-      "eligibleComments": 20,
-      "uniqueEligibleCommenters": 20,
-      "independentThreads": 2,
-      "volumeLevel": "充足",
-      "positivePct": 45,
-      "neutralPct": 18,
-      "negativePct": 37,
-      "likes": [
-        "好吃，熱量也好控制",
-        "65元份量算合理",
-        "以超商來看配料很可以"
-      ],
-      "cautions": [
-        "裡面沒有肉",
-        "味道有點甜",
-        "這款份量很少"
-      ],
-      "excerpt": "微辣料多，但當正餐吃不飽；配料多，泡菜湯微酸，辣度很低",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1762920345.A.89A.html",
-        "https://www.ptt.cc/bbs/CVS/M.1766858240.A.55D.html"
-      ],
-      "latestDate": "2025-12-28",
-      "youtube": [],
-      "kcal": 155,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://www.7-11.com.tw/freshfoods/13_luwei/images/luwei_235.png",
-        "localSrc": "images/97ea92abfef10b41.webp",
-        "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/13_luwei/index.aspx",
-        "sourceKind": "official_retailer",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "OK::曠世奇派玫瑰鹽焦糖巧克力大雪糕",
       "brand": "OK",
       "productName": "曠世奇派玫瑰鹽焦糖巧克力大雪糕",
@@ -51390,6 +51388,55 @@
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1774373781.A.22D.html",
         "sourceKind": "ptt",
         "rotate": 90
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::涓豆腐泡菜冬粉",
+      "brand": "7-11",
+      "productName": "涓豆腐泡菜冬粉",
+      "price": 65,
+      "category": "便當",
+      "fairScore": 54,
+      "recommendationScore": 56,
+      "consensus": "褒貶不一",
+      "confidence": "高",
+      "nPosts": 2,
+      "nComments": 20,
+      "rawComments": 26,
+      "eligibleComments": 20,
+      "uniqueEligibleCommenters": 20,
+      "independentThreads": 2,
+      "volumeLevel": "充足",
+      "positivePct": 44,
+      "neutralPct": 19,
+      "negativePct": 37,
+      "likes": [
+        "好吃，熱量也好控制",
+        "65元份量算合理",
+        "以超商來看配料很可以"
+      ],
+      "cautions": [
+        "裡面沒有肉",
+        "味道有點甜",
+        "這款份量很少"
+      ],
+      "excerpt": "微辣料多，但當正餐吃不飽；配料多，泡菜湯微酸，辣度很低",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1762920345.A.89A.html",
+        "https://www.ptt.cc/bbs/CVS/M.1766858240.A.55D.html"
+      ],
+      "latestDate": "2025-12-28",
+      "youtube": [],
+      "kcal": 155,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://www.7-11.com.tw/freshfoods/13_luwei/images/luwei_235.png",
+        "localSrc": "images/97ea92abfef10b41.webp",
+        "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/13_luwei/index.aspx",
+        "sourceKind": "official_retailer",
+        "rotate": 0
       },
       "vegetarian": null
     },
@@ -53120,51 +53167,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::星宇航空香蒜蝦墨魚麵",
-      "brand": "7-11",
-      "productName": "星宇航空香蒜蝦墨魚麵",
-      "price": 139,
-      "category": "泡麵",
-      "fairScore": 53,
-      "recommendationScore": 55,
-      "consensus": "褒貶不一",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 5,
-      "rawComments": 5,
-      "eligibleComments": 5,
-      "uniqueEligibleCommenters": 5,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 31,
-      "neutralPct": 16,
-      "negativePct": 53,
-      "likes": [
-        "用料不錯"
-      ],
-      "cautions": [
-        "價格偏貴",
-        "吃起來普通"
-      ],
-      "excerpt": "蒜香微辣開胃，麵條有咬勁，蝦仁新鮮脆",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795869906.A.ED5.html"
-      ],
-      "latestDate": "2026-11-28",
-      "youtube": [],
-      "kcal": 453,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/fcy0WQe.jpg",
-        "localSrc": "images/716e1450c79db75f.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795869906.A.ED5.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::真飽經典麻醬涼麵",
       "brand": "7-11",
       "productName": "真飽經典麻醬涼麵",
@@ -54311,6 +54313,64 @@
       "vegetarian": null
     },
     {
+      "id": "全家::雙月檸檬愛玉凍",
+      "brand": "全家",
+      "productName": "雙月檸檬愛玉凍",
+      "price": 69,
+      "category": "甜點",
+      "fairScore": 52,
+      "recommendationScore": null,
+      "consensus": "褒貶不一",
+      "confidence": "低",
+      "nPosts": 1,
+      "nComments": 3,
+      "rawComments": 5,
+      "eligibleComments": 3,
+      "uniqueEligibleCommenters": 3,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [
+        "1000克69元，算划算"
+      ],
+      "cautions": [
+        "69元仍不如愛之味"
+      ],
+      "excerpt": "檸檬汁易噴，愛玉軟脆難挖",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1756037817.A.ACF.html"
+      ],
+      "latestDate": "2025-08-24",
+      "youtube": [],
+      "kcal": 86,
+      "nutrition": {
+        "servingSize": "180 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 85.7,
+          "protein": 0.0,
+          "fat": 0.0,
+          "saturatedFat": 0.0,
+          "transFat": 0.0,
+          "carbohydrate": 21.4,
+          "sugar": 21.2,
+          "sodium": 29.3
+        }
+      },
+      "image": {
+        "imageUrl": "https://foodsafety.family.com.tw/product_img/003004.0524877.jpg",
+        "localSrc": "images/029b7285656af93a.webp",
+        "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/0524877",
+        "sourceKind": "official_retailer",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::原賞日式雞蛋沙拉",
       "brand": "7-11",
       "productName": "原賞日式雞蛋沙拉",
@@ -54549,64 +54609,6 @@
         "localSrc": "images/f84a4643c45a67fa.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1733892246.A.44C.html",
         "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "全家::雙月檸檬愛玉凍",
-      "brand": "全家",
-      "productName": "雙月檸檬愛玉凍",
-      "price": 69,
-      "category": "甜點",
-      "fairScore": 52,
-      "recommendationScore": null,
-      "consensus": "褒貶不一",
-      "confidence": "低",
-      "nPosts": 1,
-      "nComments": 3,
-      "rawComments": 5,
-      "eligibleComments": 3,
-      "uniqueEligibleCommenters": 3,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [
-        "1000克69元，算划算"
-      ],
-      "cautions": [
-        "69元仍不如愛之味"
-      ],
-      "excerpt": "檸檬汁易噴，愛玉軟脆難挖",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1756037817.A.ACF.html"
-      ],
-      "latestDate": "2025-08-24",
-      "youtube": [],
-      "kcal": 86,
-      "nutrition": {
-        "servingSize": "180 公克",
-        "packageServings": 1.0,
-        "servings": 1,
-        "perServing": {
-          "kcal": 85.7,
-          "protein": 0.0,
-          "fat": 0.0,
-          "saturatedFat": 0.0,
-          "transFat": 0.0,
-          "carbohydrate": 21.4,
-          "sugar": 21.2,
-          "sodium": 29.3
-        }
-      },
-      "image": {
-        "imageUrl": "https://foodsafety.family.com.tw/product_img/003004.0524877.jpg",
-        "localSrc": "images/029b7285656af93a.webp",
-        "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/0524877",
-        "sourceKind": "official_retailer",
         "rotate": 0
       },
       "vegetarian": null
@@ -56797,52 +56799,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::星級饗宴柱侯牛腱飯",
-      "brand": "7-11",
-      "productName": "星級饗宴柱侯牛腱飯",
-      "price": 109,
-      "category": "便當",
-      "fairScore": 51,
-      "recommendationScore": 52,
-      "consensus": "褒貶不一",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 14,
-      "rawComments": 18,
-      "eligibleComments": 15,
-      "uniqueEligibleCommenters": 14,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 53,
-      "neutralPct": 7,
-      "negativePct": 40,
-      "likes": [
-        "特價時可買，整體不錯吃"
-      ],
-      "cautions": [
-        "多一朵青花椰菜卻貴20元",
-        "吃起來有股怪味",
-        "料的份量太少"
-      ],
-      "excerpt": "價格較貴但較好吃，蘿蔔美味",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1775150871.A.412.html"
-      ],
-      "latestDate": "2026-04-03",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.imgur.com/IsecLfD.jpg",
-        "localSrc": "images/cb1e60c428501f81.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1775150871.A.412.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "全家::府城風味蝦仁飯飯糰",
       "brand": "全家",
       "productName": "府城風味蝦仁飯飯糰",
@@ -57173,6 +57129,52 @@
         "imageUrl": "https://pic.pimg.tw/dressingfrad/1746427395-2312046656-g_n.jpg",
         "localSrc": "images/31ada11a9761e4b1.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1749269680.A.7AE.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::星級饗宴柱侯牛腱飯",
+      "brand": "7-11",
+      "productName": "星級饗宴柱侯牛腱飯",
+      "price": 109,
+      "category": "便當",
+      "fairScore": 51,
+      "recommendationScore": 52,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 14,
+      "rawComments": 18,
+      "eligibleComments": 15,
+      "uniqueEligibleCommenters": 14,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 53,
+      "neutralPct": 7,
+      "negativePct": 40,
+      "likes": [
+        "特價時可買，整體不錯吃"
+      ],
+      "cautions": [
+        "多一朵青花椰菜卻貴20元",
+        "吃起來有股怪味",
+        "料的份量太少"
+      ],
+      "excerpt": "價格較貴但較好吃，蘿蔔美味",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1775150871.A.412.html"
+      ],
+      "latestDate": "2026-04-03",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.imgur.com/IsecLfD.jpg",
+        "localSrc": "images/cb1e60c428501f81.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1775150871.A.412.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -64326,6 +64328,51 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::麻辣豆乳湯麵",
+      "brand": "7-11",
+      "productName": "麻辣豆乳湯麵",
+      "price": 109,
+      "category": "泡麵",
+      "fairScore": 48,
+      "recommendationScore": 47,
+      "consensus": "評價兩極",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 9,
+      "rawComments": 10,
+      "eligibleComments": 9,
+      "uniqueEligibleCommenters": 9,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 52,
+      "neutralPct": 0,
+      "negativePct": 48,
+      "likes": [
+        "剩湯加白飯做泡飯好吃"
+      ],
+      "cautions": [
+        "湯頭鹹到爆",
+        "鈉1903、脂肪29"
+      ],
+      "excerpt": "微辣、湯頭好喝但偏鹹",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796042718.A.62B.html"
+      ],
+      "latestDate": "2026-11-30",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.urusai.cc/5FIOy.jpg",
+        "localSrc": "images/bdec725206e3299b.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796042718.A.62B.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "全家::胖膜胖芙可可",
       "brand": "全家",
       "productName": "胖膜胖芙可可",
@@ -64501,59 +64548,6 @@
         "imageUrl": "https://i.imgur.com/212WGOv.jpeg",
         "localSrc": "images/fa3371b91a4b61d4.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1734775502.A.4E5.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::草莓蛋糕風味馬卡龍",
-      "brand": "7-11",
-      "productName": "草莓蛋糕風味馬卡龍",
-      "price": 59,
-      "category": "甜點",
-      "fairScore": 48,
-      "recommendationScore": 46,
-      "consensus": "褒貶不一",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 6,
-      "rawComments": 7,
-      "eligibleComments": 6,
-      "uniqueEligibleCommenters": 6,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 29,
-      "neutralPct": 41,
-      "negativePct": 30,
-      "likes": [
-        "相較甜點店價格便宜"
-      ],
-      "cautions": [
-        "口味和口感都比甜點店差",
-        "內餡吃起來很膩"
-      ],
-      "excerpt": "草莓奶油略膩，外殼脆鬆且甜度不高",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1738819795.A.8E4.html"
-      ],
-      "latestDate": "2025-02-06",
-      "youtube": [
-        {
-          "channel": "那個女生 Kiki",
-          "summary": "草莓蛋糕風味濃，內餡豐厚有層次，但太厚易掉屑",
-          "score": "7.5/10",
-          "url": "https://www.youtube.com/watch?v=xqfZ60Ogymw&t=629s",
-          "date": "2025-02-26"
-        }
-      ],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.imgur.com/5QLltgk.jpeg",
-        "localSrc": "images/215d7e85cf1f5432.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1738819795.A.8E4.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -65035,6 +65029,59 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::草莓蛋糕風味馬卡龍",
+      "brand": "7-11",
+      "productName": "草莓蛋糕風味馬卡龍",
+      "price": 59,
+      "category": "甜點",
+      "fairScore": 48,
+      "recommendationScore": 46,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 6,
+      "rawComments": 7,
+      "eligibleComments": 6,
+      "uniqueEligibleCommenters": 6,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 30,
+      "neutralPct": 40,
+      "negativePct": 30,
+      "likes": [
+        "相較甜點店價格便宜"
+      ],
+      "cautions": [
+        "口味和口感都比甜點店差",
+        "內餡吃起來很膩"
+      ],
+      "excerpt": "草莓奶油略膩，外殼脆鬆且甜度不高",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1738819795.A.8E4.html"
+      ],
+      "latestDate": "2025-02-06",
+      "youtube": [
+        {
+          "channel": "那個女生 Kiki",
+          "summary": "草莓蛋糕風味濃，內餡豐厚有層次，但太厚易掉屑",
+          "score": "7.5/10",
+          "url": "https://www.youtube.com/watch?v=xqfZ60Ogymw&t=629s",
+          "date": "2025-02-26"
+        }
+      ],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.imgur.com/5QLltgk.jpeg",
+        "localSrc": "images/215d7e85cf1f5432.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1738819795.A.8E4.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "全家::綠拿鐵",
       "brand": "全家",
       "productName": "綠拿鐵",
@@ -65051,9 +65098,9 @@
       "uniqueEligibleCommenters": 5,
       "independentThreads": 1,
       "volumeLevel": "中等",
-      "positivePct": 35,
-      "neutralPct": 16,
-      "negativePct": 49,
+      "positivePct": 36,
+      "neutralPct": 14,
+      "negativePct": 50,
       "likes": [
         "蔬果汁味道大眾可接受"
       ],
@@ -65227,49 +65274,6 @@
         "imageUrl": "https://i.imgur.com/bUuBnWo.jpg",
         "localSrc": "images/6ddaf0b2263007d1.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1773768495.A.CA4.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::麻辣豆乳湯麵",
-      "brand": "7-11",
-      "productName": "麻辣豆乳湯麵",
-      "price": 109,
-      "category": "泡麵",
-      "fairScore": 48,
-      "recommendationScore": 46,
-      "consensus": "評價兩極",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 7,
-      "rawComments": 7,
-      "eligibleComments": 7,
-      "uniqueEligibleCommenters": 7,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 51,
-      "neutralPct": 0,
-      "negativePct": 49,
-      "likes": [],
-      "cautions": [
-        "湯頭鹹到爆炸",
-        "鈉1903、脂肪29"
-      ],
-      "excerpt": "微辣、湯頭好喝但偏鹹",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796042718.A.62B.html"
-      ],
-      "latestDate": "2026-11-30",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.urusai.cc/5FIOy.jpg",
-        "localSrc": "images/bdec725206e3299b.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796042718.A.62B.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -69530,6 +69534,51 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::波隆那風肉醬焗烤麵",
+      "brand": "7-11",
+      "productName": "波隆那風肉醬焗烤麵",
+      "price": 99,
+      "category": "便當",
+      "fairScore": 46,
+      "recommendationScore": 42,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 10,
+      "rawComments": 12,
+      "eligibleComments": 10,
+      "uniqueEligibleCommenters": 10,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 28,
+      "neutralPct": 18,
+      "negativePct": 54,
+      "likes": [
+        "適合當宵夜，味道不錯"
+      ],
+      "cautions": [
+        "份量真的很少",
+        "醬料不多"
+      ],
+      "excerpt": "吃起來空虛，表面一層醬、底下偏乾",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1794673835.A.6FE.html"
+      ],
+      "latestDate": "2026-11-15",
+      "youtube": [],
+      "kcal": 550,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_163.png",
+        "localSrc": "images/ff34d9291c0911a5.webp",
+        "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/17_ohlala/index.aspx",
+        "sourceKind": "official_retailer",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::泰國頭等艙梅子",
       "brand": "7-11",
       "productName": "泰國頭等艙梅子",
@@ -69748,51 +69797,6 @@
         "localSrc": "images/6dd65c92676790d6.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1774448156.A.C17.html",
         "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::波隆那風肉醬焗烤麵",
-      "brand": "7-11",
-      "productName": "波隆那風肉醬焗烤麵",
-      "price": 99,
-      "category": "便當",
-      "fairScore": 45,
-      "recommendationScore": 42,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 10,
-      "rawComments": 12,
-      "eligibleComments": 10,
-      "uniqueEligibleCommenters": 10,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 28,
-      "neutralPct": 18,
-      "negativePct": 54,
-      "likes": [
-        "適合當宵夜，味道不錯"
-      ],
-      "cautions": [
-        "份量真的很少",
-        "醬料不多"
-      ],
-      "excerpt": "吃起來空虛，表面一層醬、底下偏乾",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1794673835.A.6FE.html"
-      ],
-      "latestDate": "2026-11-15",
-      "youtube": [],
-      "kcal": 550,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://www.7-11.com.tw/freshfoods/17_ohlala/images/ohlala_163.png",
-        "localSrc": "images/ff34d9291c0911a5.webp",
-        "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/17_ohlala/index.aspx",
-        "sourceKind": "official_retailer",
         "rotate": 0
       },
       "vegetarian": null
@@ -72945,6 +72949,51 @@
       "vegetarian": null
     },
     {
+      "id": "全家::霜淇淋起司咖啡",
+      "brand": "全家",
+      "productName": "霜淇淋起司咖啡",
+      "price": null,
+      "category": "冰品",
+      "fairScore": 44,
+      "recommendationScore": 40,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 17,
+      "rawComments": 30,
+      "eligibleComments": 17,
+      "uniqueEligibleCommenters": 17,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 17,
+      "neutralPct": 22,
+      "negativePct": 61,
+      "likes": [
+        "起司口味香濃"
+      ],
+      "cautions": [
+        "尺寸偏小，底部一開始就滴",
+        "咖啡味不濃"
+      ],
+      "excerpt": "咖啡味重、起司味淡，當次尺寸偏小且滴水",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1776509174.A.773.html"
+      ],
+      "latestDate": "2026-04-18",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.verb.tw/idSY0F5X.jpg",
+        "localSrc": "images/d5a346b13222cfca.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1776509174.A.773.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::冰皮草仔粿芒果綠豆沙",
       "brand": "7-11",
       "productName": "冰皮草仔粿芒果綠豆沙",
@@ -73179,51 +73228,6 @@
         "localSrc": "images/bd89e4ef5ac7c480.webp",
         "sourcePageUrl": "https://foodsafety.family.com.tw/Web_FFD_2022/product/1538431",
         "sourceKind": "official_retailer",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "全家::霜淇淋起司咖啡",
-      "brand": "全家",
-      "productName": "霜淇淋起司咖啡",
-      "price": null,
-      "category": "冰品",
-      "fairScore": 44,
-      "recommendationScore": 40,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 17,
-      "rawComments": 30,
-      "eligibleComments": 17,
-      "uniqueEligibleCommenters": 17,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 17,
-      "neutralPct": 22,
-      "negativePct": 61,
-      "likes": [
-        "起司口味香濃"
-      ],
-      "cautions": [
-        "尺寸偏小，底部一開始就滴",
-        "咖啡味不濃"
-      ],
-      "excerpt": "咖啡味重、起司味淡，當次尺寸偏小且滴水",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1776509174.A.773.html"
-      ],
-      "latestDate": "2026-04-18",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.verb.tw/idSY0F5X.jpg",
-        "localSrc": "images/d5a346b13222cfca.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1776509174.A.773.html",
-        "sourceKind": "ptt",
         "rotate": 0
       },
       "vegetarian": null
@@ -76959,61 +76963,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::特濃奶酥麵包",
-      "brand": "7-11",
-      "productName": "特濃奶酥麵包",
-      "price": 35,
-      "category": "麵包",
-      "fairScore": 42,
-      "recommendationScore": 36,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 5,
-      "rawComments": 6,
-      "eligibleComments": 5,
-      "uniqueEligibleCommenters": 5,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 15,
-      "neutralPct": 34,
-      "negativePct": 51,
-      "likes": [
-        "麵包體較紮實、有嚼勁",
-        "內餡分布平均，最後一口仍吃得到",
-        "甜度較容易入口"
-      ],
-      "cautions": [
-        "漲價10元又縮水",
-        "25元版本比較好吃"
-      ],
-      "excerpt": "麵包較紮實，奶酥不甜膩但美味大減",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1794401490.A.74A.html"
-      ],
-      "latestDate": "2026-11-11",
-      "youtube": [
-        {
-          "channel": "黃泱綾 Naomi",
-          "summary": "麵包濕潤不乾，奶酥剛好，椰香味濃好吃",
-          "score": null,
-          "url": "https://www.youtube.com/watch?v=k6A8Gy0TN20&t=334s",
-          "date": "2026-02-01"
-        }
-      ],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/9aVDOh9.jpg",
-        "localSrc": "images/6bcac2df95bc835f.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1794401490.A.74A.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::乖乖香濃巧克力雷仔捲",
       "brand": "7-11",
       "productName": "乖乖香濃巧克力雷仔捲",
@@ -77451,6 +77400,61 @@
         "imageUrl": "https://i.imgur.com/VaRy5hy.jpeg",
         "localSrc": "images/d6d5579b1fd47627.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1741151241.A.E83.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::特濃奶酥麵包",
+      "brand": "7-11",
+      "productName": "特濃奶酥麵包",
+      "price": 35,
+      "category": "麵包",
+      "fairScore": 42,
+      "recommendationScore": 36,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 5,
+      "rawComments": 6,
+      "eligibleComments": 5,
+      "uniqueEligibleCommenters": 5,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 14,
+      "neutralPct": 35,
+      "negativePct": 51,
+      "likes": [
+        "麵包體較紮實、有嚼勁",
+        "內餡分布平均，最後一口仍吃得到",
+        "甜度較容易入口"
+      ],
+      "cautions": [
+        "漲價10元又縮水",
+        "25元版本比較好吃"
+      ],
+      "excerpt": "麵包較紮實，奶酥不甜膩但美味大減",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1794401490.A.74A.html"
+      ],
+      "latestDate": "2026-11-11",
+      "youtube": [
+        {
+          "channel": "黃泱綾 Naomi",
+          "summary": "麵包濕潤不乾，奶酥剛好，椰香味濃好吃",
+          "score": null,
+          "url": "https://www.youtube.com/watch?v=k6A8Gy0TN20&t=334s",
+          "date": "2026-02-01"
+        }
+      ],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/9aVDOh9.jpg",
+        "localSrc": "images/6bcac2df95bc835f.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1794401490.A.74A.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -80501,6 +80505,60 @@
       "vegetarian": null
     },
     {
+      "id": "全家::可可能量纖活餐包",
+      "brand": "全家",
+      "productName": "可可能量纖活餐包",
+      "price": 42,
+      "category": "麵包",
+      "fairScore": 39,
+      "recommendationScore": 32,
+      "consensus": "評價兩極",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 5,
+      "rawComments": 6,
+      "eligibleComments": 5,
+      "uniqueEligibleCommenters": 5,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 35,
+      "neutralPct": 0,
+      "negativePct": 65,
+      "likes": [
+        "有碳水和一點蛋白質"
+      ],
+      "cautions": [
+        "巧克力味不足，吃到最後不知在吃什麼",
+        "熱量降幅不大，寧買一般款",
+        "含人造奶油與棕櫚油"
+      ],
+      "excerpt": "口感意外正常，還能多吃到蛋白質",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1794446517.A.AB3.html"
+      ],
+      "latestDate": "2026-11-12",
+      "youtube": [
+        {
+          "channel": "那個女生 Kiki",
+          "summary": "巧克力不甜但麵包偏乾，適合搭飲料吃",
+          "score": "7.5/10",
+          "url": "https://www.youtube.com/watch?v=5GYTeWkFaCs&t=725s",
+          "date": "2026-09-28"
+        }
+      ],
+      "kcal": 314,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/954562416673048035.jpg",
+        "localSrc": "images/98967062f53ac7a1.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1794446517.A.AB3.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "全家::小花可頌蛋塔",
       "brand": "全家",
       "productName": "小花可頌蛋塔",
@@ -80648,102 +80706,6 @@
         "imageUrl": "https://i.imgur.com/SRZTf3J.jpeg",
         "localSrc": "images/42a979c3b9177c35.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1747819418.A.50D.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "全家::可可能量纖活餐包",
-      "brand": "全家",
-      "productName": "可可能量纖活餐包",
-      "price": 42,
-      "category": "麵包",
-      "fairScore": 39,
-      "recommendationScore": 32,
-      "consensus": "評價兩極",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 5,
-      "rawComments": 6,
-      "eligibleComments": 5,
-      "uniqueEligibleCommenters": 5,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 34,
-      "neutralPct": 0,
-      "negativePct": 66,
-      "likes": [
-        "有碳水和一點蛋白質"
-      ],
-      "cautions": [
-        "巧克力味不足，吃到最後不知在吃什麼",
-        "熱量降幅不大，寧買一般款",
-        "含人造奶油與棕櫚油"
-      ],
-      "excerpt": "口感意外正常，還能多吃到蛋白質",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1794446517.A.AB3.html"
-      ],
-      "latestDate": "2026-11-12",
-      "youtube": [
-        {
-          "channel": "那個女生 Kiki",
-          "summary": "巧克力不甜但麵包偏乾，適合搭飲料吃",
-          "score": "7.5/10",
-          "url": "https://www.youtube.com/watch?v=5GYTeWkFaCs&t=725s",
-          "date": "2026-09-28"
-        }
-      ],
-      "kcal": 314,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/954562416673048035.jpg",
-        "localSrc": "images/98967062f53ac7a1.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1794446517.A.AB3.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::可樂果濃厚臭豆腐",
-      "brand": "7-11",
-      "productName": "可樂果濃厚臭豆腐",
-      "price": 35,
-      "category": "零食",
-      "fairScore": 39,
-      "recommendationScore": 32,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 18,
-      "rawComments": 23,
-      "eligibleComments": 18,
-      "uniqueEligibleCommenters": 18,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 15,
-      "neutralPct": 16,
-      "negativePct": 69,
-      "likes": [],
-      "cautions": [
-        "臭豆腐味淡，偏辣且普通"
-      ],
-      "excerpt": "臭豆腐味淡，不嗆不臭，吃不出臭豆腐感",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html"
-      ],
-      "latestDate": "2026-04-06",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://l.urusai.cc/rpSYH.jpg",
-        "localSrc": "images/3b70a5d196676664.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -81035,6 +80997,48 @@
         "imageUrl": "https://i.imgur.com/f9eC1GX.jpeg",
         "localSrc": "images/82dec3f7616af336.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1757466233.A.2FC.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::可樂果濃厚臭豆腐",
+      "brand": "7-11",
+      "productName": "可樂果濃厚臭豆腐",
+      "price": 35,
+      "category": "零食",
+      "fairScore": 39,
+      "recommendationScore": 31,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 18,
+      "rawComments": 23,
+      "eligibleComments": 18,
+      "uniqueEligibleCommenters": 18,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 15,
+      "neutralPct": 16,
+      "negativePct": 69,
+      "likes": [],
+      "cautions": [
+        "臭豆腐味淡，偏辣且普通"
+      ],
+      "excerpt": "臭豆腐味淡，不嗆不臭，吃不出臭豆腐感",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html"
+      ],
+      "latestDate": "2026-04-06",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://l.urusai.cc/rpSYH.jpg",
+        "localSrc": "images/3b70a5d196676664.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1775476246.A.4C1.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -85608,52 +85612,6 @@
       "vegetarian": null
     },
     {
-      "id": "全家::牛乳吉棒棒",
-      "brand": "全家",
-      "productName": "牛乳吉棒棒",
-      "price": 39,
-      "category": "冰品",
-      "fairScore": 35,
-      "recommendationScore": 25,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 5,
-      "rawComments": 6,
-      "eligibleComments": 5,
-      "uniqueEligibleCommenters": 5,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 16,
-      "neutralPct": 17,
-      "negativePct": 67,
-      "likes": [
-        "當下午點心份量剛好"
-      ],
-      "cautions": [
-        "油脂感偏重",
-        "完全不像吉拿棒，買了很後悔",
-        "吃起來又甜又硬"
-      ],
-      "excerpt": "口感像法蘭奇，下午茶份量剛好",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html"
-      ],
-      "latestDate": "2026-12-02",
-      "youtube": [],
-      "kcal": 294,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/3GbJC4u.jpg",
-        "localSrc": null,
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::味鼎爆漿起司大飯糰",
       "brand": "7-11",
       "productName": "味鼎爆漿起司大飯糰",
@@ -85832,9 +85790,9 @@
       "uniqueEligibleCommenters": 34,
       "independentThreads": 2,
       "volumeLevel": "充足",
-      "positivePct": 13,
+      "positivePct": 14,
       "neutralPct": 14,
-      "negativePct": 73,
+      "negativePct": 72,
       "likes": [
         "薯餅焗飯起司很多"
       ],
@@ -85910,6 +85868,66 @@
         "imageUrl": "https://i.imgur.com/yvSmxTI.jpeg",
         "localSrc": "images/240502d5716770a1.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1722011018.A.DE6.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "全家::牛乳吉棒棒",
+      "brand": "全家",
+      "productName": "牛乳吉棒棒",
+      "price": 39,
+      "category": "冰品",
+      "fairScore": 35,
+      "recommendationScore": 25,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 7,
+      "rawComments": 8,
+      "eligibleComments": 7,
+      "uniqueEligibleCommenters": 7,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 13,
+      "neutralPct": 25,
+      "negativePct": 62,
+      "likes": [
+        "烤過更好吃"
+      ],
+      "cautions": [
+        "可以試但不必特地買",
+        "不像吉拿棒，買來很後悔",
+        "又甜又硬"
+      ],
+      "excerpt": "口感像法蘭奇，下午茶份量剛好",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html"
+      ],
+      "latestDate": "2026-12-02",
+      "youtube": [],
+      "kcal": 294,
+      "nutrition": {
+        "servingSize": "55 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 294.0,
+          "protein": 2.4,
+          "fat": 18.7,
+          "saturatedFat": 8.9,
+          "transFat": 0.0,
+          "carbohydrate": 29.0,
+          "sugar": 15.3,
+          "sodium": 188.0
+        }
+      },
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/3GbJC4u.jpg",
+        "localSrc": null,
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -89139,6 +89157,49 @@
       "vegetarian": null
     },
     {
+      "id": "全家::巴斯克泡芙",
+      "brand": "全家",
+      "productName": "巴斯克泡芙",
+      "price": 45,
+      "category": "甜點",
+      "fairScore": 32,
+      "recommendationScore": 20,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 5,
+      "rawComments": 7,
+      "eligibleComments": 5,
+      "uniqueEligibleCommenters": 5,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 0,
+      "neutralPct": 33,
+      "negativePct": 67,
+      "likes": [],
+      "cautions": [
+        "外層泡芙皮讓口感不對",
+        "只有半個泡芙，份量太少"
+      ],
+      "excerpt": "味道過關但巴斯克薄，吃完空虛不值45元",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796166411.A.8C3.html"
+      ],
+      "latestDate": "2026-12-02",
+      "youtube": [],
+      "kcal": 138,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/uEgeBS5.jpg",
+        "localSrc": null,
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796166411.A.8C3.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::翻轉布丁",
       "brand": "7-11",
       "productName": "翻轉布丁",
@@ -91393,49 +91454,6 @@
         "localSrc": "images/c989e9df11543e98.webp",
         "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/2_Light/index.aspx",
         "sourceKind": "official_retailer",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "全家::巴斯克泡芙",
-      "brand": "全家",
-      "productName": "巴斯克泡芙",
-      "price": 45,
-      "category": "甜點",
-      "fairScore": 29,
-      "recommendationScore": 15,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 4,
-      "rawComments": 5,
-      "eligibleComments": 4,
-      "uniqueEligibleCommenters": 4,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 0,
-      "neutralPct": 20,
-      "negativePct": 80,
-      "likes": [],
-      "cautions": [
-        "外圈泡芙皮讓口感變差",
-        "只有半個泡芙，份量太少"
-      ],
-      "excerpt": "味道過關但巴斯克薄，吃完空虛不值45元",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796166411.A.8C3.html"
-      ],
-      "latestDate": "2026-12-02",
-      "youtube": [],
-      "kcal": 138,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/uEgeBS5.jpg",
-        "localSrc": null,
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796166411.A.8C3.html",
-        "sourceKind": "ptt",
         "rotate": 0
       },
       "vegetarian": null
@@ -114290,50 +114308,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::宇治抹茶冰浮咖啡",
-      "brand": "7-11",
-      "productName": "宇治抹茶冰浮咖啡",
-      "price": 99,
-      "category": "飲料",
-      "fairScore": 50,
-      "recommendationScore": null,
-      "consensus": "資料不足",
-      "confidence": "低",
-      "nPosts": 1,
-      "nComments": 0,
-      "rawComments": 0,
-      "eligibleComments": 0,
-      "uniqueEligibleCommenters": 0,
-      "independentThreads": 1,
-      "volumeLevel": "不足",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [],
-      "cautions": [
-        "份量感覺偏小",
-        "冰淇淋與咖啡擠在一起",
-        "整體不算好喝又貴，不會回購"
-      ],
-      "excerpt": "不甜但不太好喝，價格高不回購",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html"
-      ],
-      "latestDate": "2026-12-02",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.ibb.co/rRgQrMrp/508865.jpg",
-        "localSrc": null,
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::昂舒巴黎草莓雙餡泡芙",
       "brand": "7-11",
       "productName": "昂舒巴黎草莓雙餡泡芙",
@@ -115035,6 +115009,50 @@
         "localSrc": "images/9e6a4e4e50be50d1.webp",
         "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/16_sandwich/index.aspx",
         "sourceKind": "official_retailer",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::宇治抹茶冰浮咖啡",
+      "brand": "7-11",
+      "productName": "宇治抹茶冰浮咖啡",
+      "price": 99,
+      "category": "飲料",
+      "fairScore": 49,
+      "recommendationScore": null,
+      "consensus": "資料不足",
+      "confidence": "低",
+      "nPosts": 1,
+      "nComments": 1,
+      "rawComments": 1,
+      "eligibleComments": 1,
+      "uniqueEligibleCommenters": 1,
+      "independentThreads": 1,
+      "volumeLevel": "不足",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [],
+      "cautions": [
+        "實際成品偏小",
+        "冰淇淋和咖啡擠在一起，容易滿出",
+        "不太甜但不太好喝，貴且不回購"
+      ],
+      "excerpt": "不甜但不太好喝，價格高不回購",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html"
+      ],
+      "latestDate": "2026-12-02",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.ibb.co/rRgQrMrp/508865.jpg",
+        "localSrc": null,
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html",
+        "sourceKind": "ptt",
         "rotate": 0
       },
       "vegetarian": null
@@ -117866,7 +117884,21 @@
         }
       ],
       "kcal": 98,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "70 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 98.3,
+          "protein": 12.5,
+          "fat": 4.3,
+          "saturatedFat": 0.6,
+          "transFat": 0.0,
+          "carbohydrate": 2.4,
+          "sugar": 1.7,
+          "sodium": 241.4
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -117906,7 +117938,21 @@
         }
       ],
       "kcal": 410,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "360 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 410.0,
+          "protein": 13.7,
+          "fat": 9.4,
+          "saturatedFat": 3.2,
+          "transFat": 0.0,
+          "carbohydrate": 68.0,
+          "sugar": 7.2,
+          "sodium": 907.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -118936,7 +118982,21 @@
         }
       ],
       "kcal": 325,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "516 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 325.0,
+          "protein": 21.2,
+          "fat": 6.2,
+          "saturatedFat": 1.5,
+          "transFat": 0.0,
+          "carbohydrate": 46.4,
+          "sugar": 6.2,
+          "sodium": 1507.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -130693,7 +130753,21 @@
         }
       ],
       "kcal": 259,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "375 毫升",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 258.8,
+          "protein": 22.5,
+          "fat": 14.3,
+          "saturatedFat": 2.6,
+          "transFat": 0.0,
+          "carbohydrate": 10.1,
+          "sugar": 4.1,
+          "sodium": 13.5
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -136501,7 +136575,21 @@
         }
       ],
       "kcal": 684,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "441 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 684.0,
+          "protein": 26.5,
+          "fat": 19.8,
+          "saturatedFat": 4.4,
+          "transFat": 0.0,
+          "carbohydrate": 99.2,
+          "sugar": 0.0,
+          "sodium": 1592.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -139364,7 +139452,21 @@
         }
       ],
       "kcal": 443,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "160 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 443.0,
+          "protein": 16.3,
+          "fat": 11.0,
+          "saturatedFat": 4.2,
+          "transFat": 0.0,
+          "carbohydrate": 69.8,
+          "sugar": 7.7,
+          "sodium": 781.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -141006,7 +141108,21 @@
         }
       ],
       "kcal": 390,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "100 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 390.0,
+          "protein": 8.8,
+          "fat": 17.8,
+          "saturatedFat": 8.8,
+          "transFat": 0.0,
+          "carbohydrate": 48.7,
+          "sugar": 12.2,
+          "sodium": 219.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -142773,7 +142889,21 @@
         }
       ],
       "kcal": 415,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "310 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 415.0,
+          "protein": 7.1,
+          "fat": 12.1,
+          "saturatedFat": 4.0,
+          "transFat": 0.0,
+          "carbohydrate": 69.1,
+          "sugar": 1.9,
+          "sodium": 961.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -143973,7 +144103,21 @@
         }
       ],
       "kcal": 577,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "497 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 577.0,
+          "protein": 32.8,
+          "fat": 15.9,
+          "saturatedFat": 5.0,
+          "transFat": 0.0,
+          "carbohydrate": 75.5,
+          "sugar": 3.5,
+          "sodium": 1680.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -144013,7 +144157,21 @@
         }
       ],
       "kcal": 388,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "132 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 388.0,
+          "protein": 17.2,
+          "fat": 21.3,
+          "saturatedFat": 4.0,
+          "transFat": 0.0,
+          "carbohydrate": 32.1,
+          "sugar": 4.4,
+          "sodium": 722.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -144507,7 +144665,21 @@
         }
       ],
       "kcal": 344,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "35 公克",
+        "packageServings": 2.0,
+        "servings": 2,
+        "perServing": {
+          "kcal": 172.0,
+          "protein": 2.8,
+          "fat": 7.4,
+          "saturatedFat": 5.7,
+          "transFat": 0.0,
+          "carbohydrate": 23.6,
+          "sugar": 8.1,
+          "sodium": 81.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -145481,7 +145653,21 @@
         }
       ],
       "kcal": 284,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "85 公克",
+        "packageServings": 2.0,
+        "servings": 2,
+        "perServing": {
+          "kcal": 142.1,
+          "protein": 10.4,
+          "fat": 5.7,
+          "saturatedFat": 1.1,
+          "transFat": 0.0,
+          "carbohydrate": 12.3,
+          "sugar": 10.4,
+          "sodium": 938.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -147001,7 +147187,21 @@
         }
       ],
       "kcal": 267,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "78 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 267.0,
+          "protein": 7.3,
+          "fat": 11.5,
+          "saturatedFat": 7.3,
+          "transFat": 0.0,
+          "carbohydrate": 33.6,
+          "sugar": 4.2,
+          "sodium": 504.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -147462,7 +147662,21 @@
         }
       ],
       "kcal": 154,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "82 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 154.0,
+          "protein": 5.2,
+          "fat": 6.0,
+          "saturatedFat": 1.5,
+          "transFat": 0.0,
+          "carbohydrate": 19.8,
+          "sugar": 4.0,
+          "sodium": 193.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -148363,7 +148577,21 @@
         }
       ],
       "kcal": 246,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "200 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 246.0,
+          "protein": 4.8,
+          "fat": 10.0,
+          "saturatedFat": 2.6,
+          "transFat": 0.0,
+          "carbohydrate": 34.0,
+          "sugar": 5.2,
+          "sodium": 574.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -148403,7 +148631,21 @@
         }
       ],
       "kcal": 311,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "210 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 311.0,
+          "protein": 14.1,
+          "fat": 10.9,
+          "saturatedFat": 4.2,
+          "transFat": 0.0,
+          "carbohydrate": 39.3,
+          "sugar": 3.2,
+          "sodium": 779.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -148883,7 +149125,21 @@
         }
       ],
       "kcal": 281,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "650 毫升",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 281.0,
+          "protein": 0.0,
+          "fat": 0.0,
+          "saturatedFat": 0.0,
+          "transFat": 0.0,
+          "carbohydrate": 70.2,
+          "sugar": 68.9,
+          "sodium": 39.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -148930,7 +149186,21 @@
         }
       ],
       "kcal": 146,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "350 毫升",
+        "packageServings": 2.0,
+        "servings": 2,
+        "perServing": {
+          "kcal": 72.8,
+          "protein": 0.4,
+          "fat": 0.0,
+          "saturatedFat": 0.0,
+          "transFat": 0.0,
+          "carbohydrate": 17.8,
+          "sugar": 16.8,
+          "sodium": 59.5
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -149297,7 +149567,21 @@
         }
       ],
       "kcal": 226,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "375 毫升",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 226.0,
+          "protein": 2.3,
+          "fat": 6.8,
+          "saturatedFat": 5.3,
+          "transFat": 0.0,
+          "carbohydrate": 39.0,
+          "sugar": 35.3,
+          "sodium": 98.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -149497,7 +149781,21 @@
         }
       ],
       "kcal": 801,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "16 公克",
+        "packageServings": 9.0,
+        "servings": 9,
+        "perServing": {
+          "kcal": 89.0,
+          "protein": 1.8,
+          "fat": 5.3,
+          "saturatedFat": 2.7,
+          "transFat": 0.0,
+          "carbohydrate": 8.6,
+          "sugar": 4.4,
+          "sodium": 31.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -151266,7 +151564,21 @@
         }
       ],
       "kcal": 234,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "168 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 234.0,
+          "protein": 11.9,
+          "fat": 4.9,
+          "saturatedFat": 0.7,
+          "transFat": 0.0,
+          "carbohydrate": 35.6,
+          "sugar": 1.3,
+          "sodium": 682.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -151306,7 +151618,21 @@
         }
       ],
       "kcal": 254,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "208 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 254.0,
+          "protein": 10.0,
+          "fat": 5.0,
+          "saturatedFat": 0.8,
+          "transFat": 0.0,
+          "carbohydrate": 42.0,
+          "sugar": 9.8,
+          "sodium": 607.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -151346,7 +151672,21 @@
         }
       ],
       "kcal": 292,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "96 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 292.0,
+          "protein": 13.6,
+          "fat": 19.2,
+          "saturatedFat": 7.1,
+          "transFat": 0.0,
+          "carbohydrate": 16.3,
+          "sugar": 0.0,
+          "sodium": 658.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -151666,7 +152006,21 @@
         }
       ],
       "kcal": 162,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "100 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 162.0,
+          "protein": 4.2,
+          "fat": 1.8,
+          "saturatedFat": 0.5,
+          "transFat": 0.0,
+          "carbohydrate": 32.2,
+          "sugar": 1.0,
+          "sodium": 326.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -151786,7 +152140,21 @@
         }
       ],
       "kcal": 104,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "75 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 103.7,
+          "protein": 12.0,
+          "fat": 4.5,
+          "saturatedFat": 1.5,
+          "transFat": 0.0,
+          "carbohydrate": 3.8,
+          "sugar": 1.5,
+          "sodium": 374.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -152113,7 +152481,21 @@
         }
       ],
       "kcal": 100,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "75 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 100.5,
+          "protein": 12.0,
+          "fat": 4.5,
+          "saturatedFat": 1.5,
+          "transFat": 0.0,
+          "carbohydrate": 3.0,
+          "sugar": 1.5,
+          "sodium": 335.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -152153,7 +152535,21 @@
         }
       ],
       "kcal": 435,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "200 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 435.0,
+          "protein": 13.2,
+          "fat": 16.6,
+          "saturatedFat": 2.8,
+          "transFat": 0.0,
+          "carbohydrate": 58.2,
+          "sugar": 5.2,
+          "sodium": 863.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -152193,7 +152589,21 @@
         }
       ],
       "kcal": 244,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "215 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 244.0,
+          "protein": 4.7,
+          "fat": 8.8,
+          "saturatedFat": 1.5,
+          "transFat": 0.0,
+          "carbohydrate": 36.6,
+          "sugar": 4.5,
+          "sodium": 773.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -152233,7 +152643,21 @@
         }
       ],
       "kcal": 171,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "107 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 171.0,
+          "protein": 4.8,
+          "fat": 1.6,
+          "saturatedFat": 0.3,
+          "transFat": 0.0,
+          "carbohydrate": 34.3,
+          "sugar": 2.8,
+          "sodium": 410.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -152793,7 +153217,21 @@
         }
       ],
       "kcal": 308,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "430 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 308.0,
+          "protein": 18.9,
+          "fat": 9.0,
+          "saturatedFat": 3.0,
+          "transFat": 0.0,
+          "carbohydrate": 37.8,
+          "sugar": 4.7,
+          "sodium": 1896.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -152833,7 +153271,21 @@
         }
       ],
       "kcal": 450,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "80 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 450.0,
+          "protein": 3.4,
+          "fat": 28.0,
+          "saturatedFat": 14.2,
+          "transFat": 0.0,
+          "carbohydrate": 46.7,
+          "sugar": 27.2,
+          "sodium": 160.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },
@@ -154207,7 +154659,21 @@
         }
       ],
       "kcal": 114,
-      "nutrition": null,
+      "nutrition": {
+        "servingSize": "40 公克",
+        "packageServings": 2.0,
+        "servings": 2,
+        "perServing": {
+          "kcal": 57.0,
+          "protein": 5.4,
+          "fat": 3.6,
+          "saturatedFat": 1.3,
+          "transFat": 0.0,
+          "carbohydrate": 0.8,
+          "sugar": 0.2,
+          "sodium": 189.0
+        }
+      },
       "image": null,
       "vegetarian": null
     },

@@ -4027,6 +4027,7 @@
 15a816b6e34b5139209566cc37127e7015402201771d4a9ad79c8802502d26dd,0.2,正向,true,codex,sentiment-v1
 15a96f1ac98dc21e27fc146fae64aec646d6c5056fc7a97694ba6a004fbf51d8,0.3,正向,true,codex,sentiment-v1
 15a991222f3afff9d0420fb56fb5c0554ac4f0913be97cf0867f13c4fa051a04,,中性,false,codex,sentiment-v1
+15ac503e7cb8575d899d704baf9d5b71618a2f53242ae94548e95511feaabee6,-0.07,中性,true,jev,sentiment-v1
 15ac6314c57af2484d40014539610122d78010e19fc6bd06c746070fc426040f,0.6,正向,true,codex,sentiment-v1
 15ac6eb7efda398460653371e6dafcd70e6ec7e507924c2a1d1a6ddd8eb3e5af,-0.9,負向,true,codex,sentiment-v1
 15b017529171e36ca3d4669bf52bf448a125713c0aa3b7b6b597adbf629473ac,0.3,正向,true,codex,sentiment-v1
@@ -6132,6 +6133,7 @@
 2110999220184124b0180b0e9c763db06c0eabda2f74aa0466ab3b792733adf4,0.25,正向,true,codex,sentiment-v1
 21112d39a3c3d319e02aa8868cc8ae303967fc1799ddac679d57fbe8fa6767d7,-0.4,負向,true,codex,sentiment-v1
 21114d5b46b4d48fd333f1523b6d94aea0eda45ed27ffcf7c8cf1f231facd622,0.0,中性,true,codex,sentiment-v1
+2111c60c87db11c32ecba0dc968d799cb64f31877892fdc2154c6fbc7fc073ad,0.5,正向,true,jev,sentiment-v1
 2112ea450f883c54ccbd3888c2e3e0cbfa310219cc903512418e510655333a42,,中性,false,codex,sentiment-v1
 211636054a6a92f59e7c61ad60caea6d1a7269f5d50855ce61177b7a5dae5adb,0.5,正向,true,codex,sentiment-v1
 2116ec2732b2b1deb14190b915feeebf25736fd5fffe5c9e9018da4ff6e558f1,0.8,正向,true,codex,sentiment-v1
@@ -10875,6 +10877,7 @@
 3a4e1ffe81b5896fb9f873da2a69632fb115bd675bca79e7099c7a1a57392ce1,,中性,false,codex,sentiment-v1
 3a4e26c1621aa52d7937dfc825c2f6ecb98e9b4bb174ecc13b720d3f9861db26,0.5,正向,true,codex,sentiment-v1
 3a4e2a442825c446abfbb5fc6a04b8278a44100bbbd376c5c64349820060e478,0.6,正向,true,codex,sentiment-v1
+3a4e73d7a6cd7387ec3968fe5fed471d91f208eaf3108aae621adf45cbd77cda,0.46,正向,true,jev,sentiment-v1
 3a4f7d32e4cab32a685cf9a4e7226bc8fdce88a64a3d6252ab51b79d133072d3,-0.7,負向,true,codex,sentiment-v1
 3a4ffa37b8c9edd852812c186ec9633bee3dd89343a6e6caa8e2e37090fa4f8a,,中性,false,codex,sentiment-v1
 3a5019b094de7302ef67907bcb3695184008fcbcf5f74121f3abebd7b0f39286,,中性,false,codex,sentiment-v1
@@ -21459,6 +21462,7 @@
 73af71854ccb7936e089959af731aaba7baa3799e8f474396f4b2ca72f9a7405,0.6,正向,true,codex,sentiment-v1
 73b0d9c630570b04fed77eb39e7a8783d9de5cde9ef76a6b586e18f6951f6ef0,0.8,正向,true,codex,sentiment-v1
 73b0f1e9ca6ed0c87847144878d6a47009d5656e932cb98f89bf9ef192ed3888,0.1,中性,true,codex,sentiment-v1
+73b1403b8f36c904186905162dd4d9cc1927215a93f8c34c02d041569d8a3cfa,-0.925,負向,true,jev,sentiment-v1
 73b1675eef7a30ddae6118d567b153da76485713cbac9f42973e3893bb4d3c62,0.3,正向,true,codex,sentiment-v1
 73b395923167f8e4afe36f78c8f2171bb89c4c7f22897d8efc0e0f2b25571f2f,0.5,正向,true,codex,sentiment-v1
 73b7c637a2c314cf154d32f1fb578dec5b1a65780032f77025fbcf0b0b04ca63,-0.3,負向,true,codex,sentiment-v1
@@ -24232,6 +24236,7 @@
 829d2add2b85f746b95bb24d164b800188a7f46dcba85c36f865fedeaf19fe37,0.6,正向,true,codex,sentiment-v1
 829d8fc8067067050ebd1130998e2f9a5b4fee8c3642b13326339c729ea098f0,,中性,false,codex,sentiment-v1
 829e3f7104455d475ef0c97c17c5c01d5908ef7cf3e8ef2d2ae5c97a7ed9bd62,-0.5,負向,true,codex,sentiment-v1
+829eedce1ababf4b0cd64ea47cbe02b0d3d5b827978c3c767398286ecd552142,0.07,中性,true,jev,sentiment-v1
 82a1b97629dd1c7df33d45ba5d952e092db1f65e87ca661f11b02a5f2ea9d80f,,中性,false,codex,sentiment-v1
 82a22b7a04fa9fa4cc9e213adb32c75c4973ecf86585bda4b7d3f6dd3fd702ae,,中性,false,codex,sentiment-v1
 82a2cf007c61ef8c9af00852803de735f56740a5ef1995cb573d26200e69306f,,中性,false,codex,sentiment-v1
@@ -28500,6 +28505,7 @@
 99affee85ac95ebb6fee5241d09ab663c8d53032664e086e4cde021a4649302b,,中性,false,codex,sentiment-v1
 99b081340f38c53cd651c79bea0a27e73c37e3b91f26da4f3a9b95a00f265c63,-0.9,負向,true,codex,sentiment-v1
 99b0f9c649eca44ee24385a97d9b2377cf34d9032216789f89ed4a7e438641f7,,中性,false,codex,sentiment-v1
+99b1a43f09e01c10cb3376c64d92f8df5af2972c9166450eb4326748e0f331f1,,中性,false,jev,sentiment-v1
 99b22febe1356746b01d2120397a98976d5a257c9d648c9ebc2ce067f51dbba2,,中性,false,codex,sentiment-v1
 99b65b1850bbc14ae3c455d4e256366b1e43b3428b945daaea9824f271ef8292,0.4,正向,true,codex,sentiment-v1
 99b7fa637faa2a8bf40af51c754c9b59ecdb11e8bd89d8c2ae8c6f25e3ebc1fe,,中性,false,codex,sentiment-v1
@@ -30695,6 +30701,7 @@ a53174a1e35da75cd7e18f98f87bc522a478caf41ef7c79496c630557f4bd4c6,-0.6,負向,tru
 a531fe01e26ed39a6b1cd4130269ef0c42a29d3ee0213d03acf93d99910c5077,0.6,正向,true,codex,sentiment-v1
 a5320837a775bd4ac2543e46e89373a488eb28f6687ddad3e4c6fb2b3c1a5b31,-0.55,負向,true,codex,sentiment-v1
 a5344f4ca15bc62f35a7b0fa49c44aac1eaa09795031ba9f8af6dc639be7db85,0.8,正向,true,codex,sentiment-v1
+a534bfd8409b5f90f8bfaa4de42fe80bf6544176f0494dfa1622da1aae2d0c99,,中性,false,jev,sentiment-v1
 a535938949708d7f71be12566db73ddd606c3c168e238a4b0188b6871f0dd25c,-0.8,負向,true,codex,sentiment-v1
 a5360e2b7a1cd9034cc6647234e94f59b919700b7a3576b87a9d3e810991871d,0.4,正向,true,codex,sentiment-v1
 a53687c9c08d42f20f23fbb9e81ca5bb44dc14950e33c2c756ad6492c16f44c6,,中性,false,codex,sentiment-v1
@@ -33072,6 +33079,7 @@ b295b4bfa71b6d44a789f9af26b47ef192d9339c1d32f905be49b974b7a549a2,,中性,false,c
 b295fc0d8a748a4fce73db5b5bb02d7f1bd031735e1323682d5201461f16f517,0.2,正向,true,codex,sentiment-v1
 b29a46bdd16fb6225fee4de7c0781ec9e15ef146de27ce307ad8c0caf07f8787,0.7,正向,true,codex,sentiment-v1
 b29b37c4ff31b8ff0b820a1b35a47d51a83eb0c6c356d9e1f9e15d05f727162d,0.5,正向,true,codex,sentiment-v1
+b29d297784a78cc31d0653d81f8b472b3945814d53c1762f7d0b7775c5ae8dad,0.01,中性,true,jev,sentiment-v1
 b29e0cd45f61a92e7d4dc38a07a5ee59d170e926b90ed99ac9c6add32474ca3e,-0.7,負向,true,codex,sentiment-v1
 b2a0f99b0268e2a28001553d8741ffecc09f92c2b2a86e6a1287230147d9ff64,-0.5,負向,true,codex,sentiment-v1
 b2a1cdc76451bcca597f2d12c318c2a84a294c86c34dbec21ba8862d379594e6,0.135,正向,true,jev,sentiment-v1
@@ -35413,6 +35421,7 @@ bf7865a1dacff2eb53d9f1544f23988059f2148fc5c72df95cc0776a8afa39a7,,中性,false,c
 bf7f9f4b3ff272f38f0d71a442723fc5a3728896d1e04ff7ef530f6158649a57,-0.6,負向,true,codex,sentiment-v1
 bf80b59c7259e9ddaac7f1929a903a5e785f9de9ba944f0d862bf9ef973bd1e4,,中性,false,codex,sentiment-v1
 bf815ed22570357b8930a39aa0eda744051d9409b35d67b1f8c8b4eae921bdbc,,中性,false,codex,sentiment-v1
+bf844d96eed40211f27ada7b77930c6de18fd955b1c378619fcc6d94b372e4f2,-0.68,負向,true,jev,sentiment-v1
 bf84f1557d00a597e5acbea445dc7af5e1f1456d9ecce15789e353255a339a03,-0.6,負向,true,codex,sentiment-v1
 bf86a85a99f18b1b29f9ef071d70a2d5ffac700aa2ba8d34f056c681485e5382,,中性,false,codex,sentiment-v1
 bf880bcef09e5164081da202a2ab811aa4759d30827544622991c7cd1a991b77,-0.8,負向,true,codex,sentiment-v1
@@ -44199,6 +44208,7 @@ ef1fe425d8194da3168b07c3cfa24dd2cbdacd7410ce92727b53497181f1d7d9,0.0,中性,true
 ef20dfad4fee000e55863d3c89ab2549b6ed99d44533ed696634c5a6b62f4ccd,-0.5,負向,true,codex,sentiment-v1
 ef2274d9916f2b32afb6bfec8f1a449b204c31db3759b530efb3c4461da4330f,-0.6,負向,true,codex,sentiment-v1
 ef22b1802cadc47e151d82e6d17556208ed05a17a242e2d561bbb10f8e4fa7c4,,中性,false,jev,sentiment-v1
+ef24fa630a8327be5743bd6f230aa9cfa5998a0c2371bb692632a48a53f3d47a,0.425,正向,true,jev,sentiment-v1
 ef2534e550d2440dd9fadc8b7a7c19dad1634f93369b59f1dec6e5a8d8f03eab,,中性,false,codex,sentiment-v1
 ef263dcbe81f6f46f711f487b4e4cc30abc250e2bbca99be84f57ebc9ab6e972,0.9,正向,true,codex,sentiment-v1
 ef2642dc61a56c42261ded6b77fe5ebba77a07734ffa5655132da2bdd4c8a5ca,0.3,正向,true,codex,sentiment-v1
@@ -45041,6 +45051,7 @@ f386722d5903394fc68bd4d1b9627ae87d09733331cdf6d0e0e15c0f971b7371,-0.5,負向,tru
 f38740f2e65269d3864d0c96f41d1caba4a57df4e68a70b7951f96a5d9e2e80f,0.5,正向,true,codex,sentiment-v1
 f38a20f8ef3fff08b5f00f0485af46e75de95377e38adfeef7335baa804675e1,-0.5,負向,true,codex,sentiment-v1
 f38a5307f9e26ecdc299991ea357cb9b44464f8471a1bf0e8886e0afa00a8df3,0.5,正向,true,codex,sentiment-v1
+f38c4d23e6150d769b5de5b7c81be1e9ea131847b75c8f0390772e895a1e2429,-0.335,負向,true,jev,sentiment-v1
 f38d529ec833296d0dcd9161366b944105d42d00ebc49f3e8a351534869eaccd,0.3,正向,true,codex,sentiment-v1
 f38d9f3f9499365ce913f6373b4ed3ae86e81756680f9ac118ae5dbfab10eb71,,中性,false,codex,sentiment-v1
 f3901d38eb6688e6559ddcc161d100d1987a1cef5540ec709830127c29d1b9e7,-0.65,負向,true,codex,sentiment-v1
@@ -45947,6 +45958,7 @@ f8608bf36ad1f4c3800d6445944ed655d65b6ed34f717e056451b6fbed58b6d2,-0.6,負向,tru
 f86174780987f7bdb4fe9a7fc6e4648df811b5bf1faf946cba1edf55c6367810,-0.8,負向,true,codex,sentiment-v1
 f862810a6cb7da33cf416686ff7d50ea2e01dea71f16575152d722b6a182f11b,0.9,正向,true,codex,sentiment-v1
 f86289fb108f168c6e182701718a3be57638eb601ffda527330b2ec4f1b67097,-0.8,負向,true,codex,sentiment-v1
+f86352c15842b9c50d84ee3cdbcc69a8b52f16f22134b5d2e3afa4f228b902f3,0.55,正向,true,jev,sentiment-v1
 f8659102edc6b29195b808cc0eb4d009ff9bb188576c904a2b9065a0c1fa4c6d,,中性,false,codex,sentiment-v1
 f8664336ac3b0ac277b3bceacb903570bfc3f098036e7046b907e46bf2d15186,0.3,正向,true,codex,sentiment-v1
 f8665c5ffe46dbff6c8329d59554286975d401e8e6998164d8675bd12094417f,0.5,正向,true,codex,sentiment-v1
@@ -47051,6 +47063,7 @@ fe8dc7874b7bad303a958ced613ccecf21c9c4146b70040ffcbf5d04cb665367,-0.8,負向,tru
 fe8dcb0647fd841e514dc78a6c918c3937133519bccf2765f55c517389688a3a,-0.6,負向,true,codex,sentiment-v1
 fe8e537193bcddd73df578e611545cbc9e3253f63b8d09d885cf7ef9377670e0,0.6,正向,true,codex,sentiment-v1
 fe8f00ea38d241d657f35abd50e3ccc8429488277426d6469894d760e98df58f,0.5,正向,true,codex,sentiment-v1
+fe8f1567dc1ece5fada5034de642d42904d28d95caaf5e3359e844fd66e4f6c4,0.195,正向,true,jev,sentiment-v1
 fe901eae99762739dcb25eb7614dfcfd8d17c80b78642f439f63362ff240c26b,0.3,正向,true,codex,sentiment-v1
 fe9118667d9156552739c673f1b812f358a893fd30a78b6939bdb8169b50c4d5,0.0,中性,true,codex,sentiment-v1
 fe91d45f72406e608f45df1b04aa7c0929c0b0928daccf0a83ee5aad186cd0e2,0.0,中性,true,codex,sentiment-v1
