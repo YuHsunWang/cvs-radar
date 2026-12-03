@@ -18,6 +18,7 @@ Env overrides: MODEL RUNNER YOUTUBE_ENV CACHE MAX_VIDEOS LOOKBACK_DAYS (a one-of
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import os
 import re
@@ -38,6 +39,7 @@ from cvs_radar.youtube_reviews import (  # noqa: E402
 )
 
 API = "https://www.googleapis.com/youtube/v3/"
+MAX_UPLOAD_PAGES = 100  # At most 5,000 uploads per channel, even for a backfill.
 MODEL = os.environ.get("MODEL", "gpt-5.6-luna")
 RUNNER = os.environ.get("RUNNER", str(Path.home() / ".claude/skills/codex-direct/scripts/run-codex.mjs"))
 CACHE = Path(os.environ.get("CACHE", Path.home() / ".cache/cvs-radar/youtube"))
@@ -90,7 +92,7 @@ def new_videos(key: str, seen: set[str], lookback_days: int) -> list[dict]:
     info = api("channels", key, part="contentDetails", id=",".join(channels))
     for channel in info["items"]:
         playlist, token = channel["contentDetails"]["relatedPlaylists"]["uploads"], ""
-        for _ in range(4):  # 200 uploads is far past any lookback window
+        for _ in range(MAX_UPLOAD_PAGES):
             page = api("playlistItems", key, part="snippet", playlistId=playlist, maxResults=50, **({"pageToken": token} if token else {}))
             older = False
             for item in page["items"]:
@@ -105,6 +107,8 @@ def new_videos(key: str, seen: set[str], lookback_days: int) -> list[dict]:
             token = page.get("nextPageToken", "")
             if older or not token:
                 break
+        else:
+            log(f"{channels[channel['id']]}: stopped at the {MAX_UPLOAD_PAGES}-page uploads limit")
     if found:
         details = {}
         for start in range(0, len(found), 50):
@@ -213,13 +217,13 @@ def transcript(video: dict) -> Path:
     return out
 
 
-def codex(prompt_name: str, video_id: str, work: Path) -> None:
+def codex(prompt_name: str, video_id: str, work: Path, search: bool = False) -> None:
     prompt = (PROMPTS / prompt_name).read_text(encoding="utf-8").replace("__ID__", video_id)
     prompt_path = work / f"{video_id}.{prompt_name}"
     prompt_path.write_text(prompt, encoding="utf-8")
     subprocess.run(
         ["node", RUNNER, str(prompt_path), "--cwd", str(work), "--model", MODEL, "--allow-non-git",
-         "--timeout", "1800000", "--inactivity-timeout", "600000"],
+         "--timeout", "1800000", "--inactivity-timeout", "600000", *(["--search"] if search else [])],
         check=True, stdout=subprocess.DEVNULL, timeout=2000,
     )
 
@@ -238,6 +242,29 @@ def site_product_ids() -> set[str]:
     return {p["id"] for p in json.loads(data.read_text(encoding="utf-8"))["products"]}
 
 
+def official_names() -> list[str]:
+    """`brand::name` from the stores' own websites (fetch_official_kcal/nutrition.py)."""
+    names = set()
+    for path in (ROOT / "data/labels/official_kcal.csv", ROOT / "data/labels/official_nutrition.csv"):
+        if path.exists():
+            with path.open(encoding="utf-8-sig", newline="") as handle:
+                names |= {f"{r['brand']}::{r['official_name']}" for r in csv.DictReader(handle) if r.get("official_name")}
+    return sorted(names)
+
+
+def apply_name_fix(row: dict, verdict: dict, duration: int) -> dict:
+    """The verifier's web-checked package name, if it passes the same row checks."""
+    name = str(verdict.get("name") or "").strip()
+    if not name or name == row["product_name"]:
+        return row
+    fixed = {**row, "product_name": name}
+    if errors := review_errors(fixed, duration):
+        log(f"{row['video_id']}: ignored name fix {row['product_name']} -> {name}: {'; '.join(errors)}")
+        return row
+    log(f"{row['video_id']}: name {row['product_name']} -> {name} ({verdict.get('name_source', 'no source')})")
+    return fixed
+
+
 def review_rows(video: dict, work: Path, known_ids: set[str]) -> list[dict]:
     """Extract, check mechanically, verify against the transcript; return the rows to publish."""
     video_id = video["video_id"]
@@ -245,6 +272,7 @@ def review_rows(video: dict, work: Path, known_ids: set[str]) -> list[dict]:
     (work / f"{video_id}.meta.json").write_text(json.dumps(
         {key: video[key] for key in ("channel", "published", "title", "description", "duration")}, ensure_ascii=False, indent=1), encoding="utf-8")
     (work / "candidates.txt").write_text("\n".join(sorted(known_ids)) + "\n", encoding="utf-8")
+    (work / "official.txt").write_text("\n".join(official_names()) + "\n", encoding="utf-8")
 
     codex("youtube-extract.md", video_id, work)
     rows = []
@@ -261,12 +289,15 @@ def review_rows(video: dict, work: Path, known_ids: set[str]) -> list[dict]:
         return []
 
     (work / f"{video_id}.extract.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-    codex("youtube-verify.md", video_id, work)
+    codex("youtube-verify.md", video_id, work, search=True)
     verdicts = {v.get("index"): v for v in read_json_list(work / f"{video_id}.verify.json") if isinstance(v, dict)}
     kept = []
     for index, row in enumerate(rows):
         verdict = verdicts.get(index, {})
         if verdict.get("keep") is True:
+            row = apply_name_fix(row, verdict, video["duration"])
+            if not row["product_id"] and f"{row['brand']}::{row['product_name']}" in known_ids:
+                row["product_id"] = f"{row['brand']}::{row['product_name']}"  # the fixed name is a listed product
             kept.append(row)
         else:  # a missing verdict counts as a rejection
             log(f"{video_id}: verifier dropped {row['product_name']}: {verdict.get('reason', 'no verdict')}")

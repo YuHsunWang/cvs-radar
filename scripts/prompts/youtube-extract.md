@@ -16,7 +16,11 @@ yourself; do not write a script to do it.
   transcript is machine speech recognition and mishears names
   (賣味噌→麥味噌, 卵歐→軟歐, 東洋貢→冬蔭功, 勢力價→士力架, 夏慕妮→夏慕尼). Fix
   obvious mishearings using the title, the description and the candidate list.
-  No price, no brand prefix, at most 30 characters.
+  `official.txt` lists names from the stores' own websites (`brand::name`,
+  products on sale since 2026-09; older products are often missing). When it
+  has the same product — same main ingredients and flavour, not merely
+  similar wording — use that official name exactly (e.g. heard 金蝦醬牛豚雙賞飯,
+  official 金沙醬牛豚雙饗飯). No price, no brand prefix, at most 30 characters.
 - `product_id`: if the same product is in `candidates.txt` (one `brand::name`
   per line, the products the site already lists), copy that line exactly.
   Only when you are sure it is the same item, not just a similar one.
