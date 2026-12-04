@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:32:25+08:00",
+  "generatedAt": "2026-12-05T03:11:26+08:00",
   "siteBuiltAt": "2026-08-25T01:15:01.401105+00:00",
   "products": [
     {
@@ -4329,6 +4329,44 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::雪樹伏特加",
+      "brand": "7-11",
+      "productName": "雪樹伏特加",
+      "price": 79,
+      "category": "飲料",
+      "fairScore": 75,
+      "recommendationScore": 91,
+      "consensus": "一致好評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 8,
+      "rawComments": 9,
+      "eligibleComments": 8,
+      "uniqueEligibleCommenters": 8,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 89,
+      "neutralPct": 11,
+      "negativePct": 0,
+      "likes": [
+        "凍飲評價高，可搭柳橙汁或蔓越莓汁",
+        "喜歡雪樹，Grey Goose味道太重",
+        "瓶身外型不錯看"
+      ],
+      "cautions": [],
+      "excerpt": "瓶身很美，加冰塊配可樂好喝",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795706926.A.541.html"
+      ],
+      "latestDate": "2026-11-26",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": null,
+      "vegetarian": null
+    },
+    {
       "id": "全家::阿莎咪米草莓厚奶雲餡泡芙",
       "brand": "全家",
       "productName": "阿莎咪米草莓厚奶雲餡泡芙",
@@ -5131,43 +5169,6 @@
         "sourceKind": "ptt",
         "rotate": 0
       },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::雪樹伏特加",
-      "brand": "7-11",
-      "productName": "雪樹伏特加",
-      "price": 79,
-      "category": "飲料",
-      "fairScore": 74,
-      "recommendationScore": 91,
-      "consensus": "一致好評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 7,
-      "rawComments": 8,
-      "eligibleComments": 7,
-      "uniqueEligibleCommenters": 7,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 87,
-      "neutralPct": 13,
-      "negativePct": 0,
-      "likes": [
-        "雪樹凍飲很出色，可搭柳橙汁或蔓越莓汁",
-        "瓶身外型好看"
-      ],
-      "cautions": [],
-      "excerpt": "瓶身很美，加冰塊配可樂好喝",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795706926.A.541.html"
-      ],
-      "latestDate": "2026-11-26",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": null,
       "vegetarian": null
     },
     {
@@ -81807,6 +81808,66 @@
       "vegetarian": null
     },
     {
+      "id": "全家::牛乳吉棒棒",
+      "brand": "全家",
+      "productName": "牛乳吉棒棒",
+      "price": 39,
+      "category": "冰品",
+      "fairScore": 38,
+      "recommendationScore": 30,
+      "consensus": "褒貶不一",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 8,
+      "rawComments": 9,
+      "eligibleComments": 8,
+      "uniqueEligibleCommenters": 8,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 23,
+      "neutralPct": 22,
+      "negativePct": 55,
+      "likes": [
+        "烤過後比較好吃"
+      ],
+      "cautions": [
+        "油脂感很重",
+        "完全不像吉拿棒，買來很後悔",
+        "又甜又硬"
+      ],
+      "excerpt": "口感像法蘭奇，下午茶份量剛好",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html"
+      ],
+      "latestDate": "2026-12-02",
+      "youtube": [],
+      "kcal": 294,
+      "nutrition": {
+        "servingSize": "55 公克",
+        "packageServings": 1.0,
+        "servings": 1,
+        "perServing": {
+          "kcal": 294.0,
+          "protein": 2.4,
+          "fat": 18.7,
+          "saturatedFat": 8.9,
+          "transFat": 0.0,
+          "carbohydrate": 29.0,
+          "sugar": 15.3,
+          "sodium": 188.0
+        }
+      },
+      "image": {
+        "imageUrl": "https://i.meee.com.tw/3GbJC4u.jpg",
+        "localSrc": null,
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::立頓焙茶歐蕾",
       "brand": "7-11",
       "productName": "立頓焙茶歐蕾",
@@ -85874,66 +85935,6 @@
       "vegetarian": null
     },
     {
-      "id": "全家::牛乳吉棒棒",
-      "brand": "全家",
-      "productName": "牛乳吉棒棒",
-      "price": 39,
-      "category": "冰品",
-      "fairScore": 35,
-      "recommendationScore": 25,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 7,
-      "rawComments": 8,
-      "eligibleComments": 7,
-      "uniqueEligibleCommenters": 7,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 13,
-      "neutralPct": 25,
-      "negativePct": 62,
-      "likes": [
-        "烤過更好吃"
-      ],
-      "cautions": [
-        "可以試但不必特地買",
-        "不像吉拿棒，買來很後悔",
-        "又甜又硬"
-      ],
-      "excerpt": "口感像法蘭奇，下午茶份量剛好",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html"
-      ],
-      "latestDate": "2026-12-02",
-      "youtube": [],
-      "kcal": 294,
-      "nutrition": {
-        "servingSize": "55 公克",
-        "packageServings": 1.0,
-        "servings": 1,
-        "perServing": {
-          "kcal": 294.0,
-          "protein": 2.4,
-          "fat": 18.7,
-          "saturatedFat": 8.9,
-          "transFat": 0.0,
-          "carbohydrate": 29.0,
-          "sugar": 15.3,
-          "sodium": 188.0
-        }
-      },
-      "image": {
-        "imageUrl": "https://i.meee.com.tw/3GbJC4u.jpg",
-        "localSrc": null,
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::伊藤園oiocha檸檬風味綠茶",
       "brand": "7-11",
       "productName": "伊藤園oiocha檸檬風味綠茶",
@@ -89168,7 +89169,7 @@
       "confidence": "中",
       "nPosts": 1,
       "nComments": 5,
-      "rawComments": 7,
+      "rawComments": 8,
       "eligibleComments": 5,
       "uniqueEligibleCommenters": 5,
       "independentThreads": 1,
@@ -89176,9 +89177,11 @@
       "positivePct": 0,
       "neutralPct": 33,
       "negativePct": 67,
-      "likes": [],
+      "likes": [
+        "覺得很好吃，還到處找它"
+      ],
       "cautions": [
-        "外層泡芙皮讓口感不對",
+        "多一層泡芙皮，口感不對勁",
         "只有半個泡芙，份量太少"
       ],
       "excerpt": "味道過關但巴斯克薄，吃完空虛不值45元",
@@ -90421,50 +90424,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::21plus好食蛋白飯糰拌拌餐",
-      "brand": "7-11",
-      "productName": "21plus好食蛋白飯糰拌拌餐",
-      "price": 99,
-      "category": "便當",
-      "fairScore": 30,
-      "recommendationScore": 17,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 33,
-      "rawComments": 41,
-      "eligibleComments": 34,
-      "uniqueEligibleCommenters": 33,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 9,
-      "neutralPct": 15,
-      "negativePct": 76,
-      "likes": [],
-      "cautions": [
-        "沒有蔬菜配料",
-        "份量少，價格也不划算",
-        "配料分開裝，還要自己攪拌"
-      ],
-      "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
-      ],
-      "latestDate": "2026-11-27",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.mopix.cc/eMb1X3.jpg",
-        "localSrc": "images/2f475a6024f99cd0.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::晶英拿坡里丹麥派",
       "brand": "7-11",
       "productName": "晶英拿坡里丹麥派",
@@ -90984,6 +90943,50 @@
         "imageUrl": "https://i.imgur.com/6fFyKLh.jpeg",
         "localSrc": "images/cd76988a73252413.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1732262329.A.3D8.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::21plus好食蛋白飯糰拌拌餐",
+      "brand": "7-11",
+      "productName": "21plus好食蛋白飯糰拌拌餐",
+      "price": 99,
+      "category": "便當",
+      "fairScore": 29,
+      "recommendationScore": 16,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 34,
+      "rawComments": 42,
+      "eligibleComments": 35,
+      "uniqueEligibleCommenters": 34,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 9,
+      "neutralPct": 14,
+      "negativePct": 77,
+      "likes": [],
+      "cautions": [
+        "連配菜都沒有",
+        "份量少，價格高到打折也不想買",
+        "分裝還要自己拌，89元才勉強接受"
+      ],
+      "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
+      ],
+      "latestDate": "2026-11-27",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.mopix.cc/eMb1X3.jpg",
+        "localSrc": "images/2f475a6024f99cd0.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html",
         "sourceKind": "ptt",
         "rotate": 0
       },

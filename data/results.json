@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:32:25+08:00",
+  "generated_at": "2026-12-05T03:11:26+08:00",
   "reports": [
     {
       "brand": "全家",
@@ -4014,6 +4014,48 @@
       ]
     },
     {
+      "brand": "7-11",
+      "product_name": "雪樹伏特加",
+      "fair_score": 74.8,
+      "consensus": "一致好評",
+      "confidence": "高",
+      "n_eff": 8.97,
+      "score_std": 0.13,
+      "n_posts": 1,
+      "n_comments": 9,
+      "n_eligible_comments": 8,
+      "n_unique_commenters": 8,
+      "score_weight_sum": 8.7883,
+      "score_weighted_sum": 6.824967,
+      "score_weight_square_sum": 8.61458457,
+      "positive_weight": 7.7883,
+      "neutral_weight": 1.0,
+      "negative_weight": 0,
+      "contributors": [],
+      "rep_positive": [
+        "凍飲評價高，可搭柳橙汁或蔓越莓汁",
+        "喜歡雪樹，Grey Goose味道太重",
+        "瓶身外型不錯看"
+      ],
+      "rep_negative": [],
+      "product_key": "7-11:雪樹伏特加",
+      "score_mean": 0.7766,
+      "price": 79,
+      "category": "飲料",
+      "competitor_mention_count": 0,
+      "competitor_preference_count": 0,
+      "competitor_own_preference_count": 0,
+      "competitor_brands": [],
+      "shill_ratio": 0.0,
+      "shill_flag": false,
+      "latest_post_date": "2026-11-26T23:28:44+08:00",
+      "review_excerpt": "瓶身很美，加冰塊配可樂好喝",
+      "review_provisional": false,
+      "post_urls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795706926.A.541.html"
+      ]
+    },
+    {
       "brand": "全家",
       "product_name": "阿莎咪米草莓厚奶雲餡泡芙",
       "fair_score": 74.8,
@@ -4777,47 +4819,6 @@
       "review_provisional": false,
       "post_urls": [
         "https://www.ptt.cc/bbs/CVS/M.1756819312.A.247.html"
-      ]
-    },
-    {
-      "brand": "7-11",
-      "product_name": "雪樹伏特加",
-      "fair_score": 74.4,
-      "consensus": "一致好評",
-      "confidence": "中",
-      "n_eff": 7.97,
-      "score_std": 0.138,
-      "n_posts": 1,
-      "n_comments": 8,
-      "n_eligible_comments": 7,
-      "n_unique_commenters": 7,
-      "score_weight_sum": 7.7883,
-      "score_weighted_sum": 6.034967,
-      "score_weight_square_sum": 7.61458457,
-      "positive_weight": 6.7883,
-      "neutral_weight": 1.0,
-      "negative_weight": 0,
-      "contributors": [],
-      "rep_positive": [
-        "雪樹凍飲很出色，可搭柳橙汁或蔓越莓汁",
-        "瓶身外型好看"
-      ],
-      "rep_negative": [],
-      "product_key": "7-11:雪樹伏特加",
-      "score_mean": 0.7749,
-      "price": 79,
-      "category": "飲料",
-      "competitor_mention_count": 0,
-      "competitor_preference_count": 0,
-      "competitor_own_preference_count": 0,
-      "competitor_brands": [],
-      "shill_ratio": 0.0,
-      "shill_flag": false,
-      "latest_post_date": "2026-11-26T23:28:44+08:00",
-      "review_excerpt": "瓶身很美，加冰塊配可樂好喝",
-      "review_provisional": false,
-      "post_urls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795706926.A.541.html"
       ]
     },
     {
@@ -74869,6 +74870,50 @@
       ]
     },
     {
+      "brand": "全家",
+      "product_name": "牛乳吉棒棒",
+      "fair_score": 38.2,
+      "consensus": "褒貶不一",
+      "confidence": "高",
+      "n_eff": 8.97,
+      "score_std": 0.253,
+      "n_posts": 1,
+      "n_comments": 9,
+      "n_eligible_comments": 8,
+      "n_unique_commenters": 8,
+      "score_weight_sum": 8.7451,
+      "score_weighted_sum": 3.2198035,
+      "score_weight_square_sum": 8.52903615,
+      "positive_weight": 1.99,
+      "neutral_weight": 1.97,
+      "negative_weight": 4.7851,
+      "contributors": [],
+      "rep_positive": [
+        "烤過後比較好吃"
+      ],
+      "rep_negative": [
+        "油脂感很重",
+        "完全不像吉拿棒，買來很後悔",
+        "又甜又硬"
+      ],
+      "product_key": "全家:牛乳吉棒棒",
+      "score_mean": 0.3682,
+      "price": 39,
+      "category": "冰品",
+      "competitor_mention_count": 0,
+      "competitor_preference_count": 0,
+      "competitor_own_preference_count": 0,
+      "competitor_brands": [],
+      "shill_ratio": 0.0,
+      "shill_flag": false,
+      "latest_post_date": "2026-12-02T06:41:06+08:00",
+      "review_excerpt": "口感像法蘭奇，下午茶份量剛好",
+      "review_provisional": false,
+      "post_urls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html"
+      ]
+    },
+    {
       "brand": "7-11",
       "product_name": "立頓焙茶歐蕾",
       "fair_score": 38.0,
@@ -78526,50 +78571,6 @@
       ]
     },
     {
-      "brand": "全家",
-      "product_name": "牛乳吉棒棒",
-      "fair_score": 35.0,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "n_eff": 7.97,
-      "score_std": 0.245,
-      "n_posts": 1,
-      "n_comments": 8,
-      "n_eligible_comments": 7,
-      "n_unique_commenters": 7,
-      "score_weight_sum": 7.7451,
-      "score_weighted_sum": 2.5648035,
-      "score_weight_square_sum": 7.52903615,
-      "positive_weight": 0.99,
-      "neutral_weight": 1.97,
-      "negative_weight": 4.7851,
-      "contributors": [],
-      "rep_positive": [
-        "烤過更好吃"
-      ],
-      "rep_negative": [
-        "可以試但不必特地買",
-        "不像吉拿棒，買來很後悔",
-        "又甜又硬"
-      ],
-      "product_key": "全家:牛乳吉棒棒",
-      "score_mean": 0.3312,
-      "price": 39,
-      "category": "冰品",
-      "competitor_mention_count": 0,
-      "competitor_preference_count": 0,
-      "competitor_own_preference_count": 0,
-      "competitor_brands": [],
-      "shill_ratio": 0.0,
-      "shill_flag": false,
-      "latest_post_date": "2026-12-02T06:41:06+08:00",
-      "review_excerpt": "口感像法蘭奇，下午茶份量剛好",
-      "review_provisional": false,
-      "post_urls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796164868.A.478.html"
-      ]
-    },
-    {
       "brand": "7-11",
       "product_name": "伊藤園oiocha檸檬風味綠茶",
       "fair_score": 34.9,
@@ -81436,7 +81437,7 @@
       "n_eff": 6.0,
       "score_std": 0.204,
       "n_posts": 1,
-      "n_comments": 7,
+      "n_comments": 8,
       "n_eligible_comments": 5,
       "n_unique_commenters": 5,
       "score_weight_sum": 5.9427,
@@ -81446,9 +81447,11 @@
       "neutral_weight": 1.9625,
       "negative_weight": 3.9802,
       "contributors": [],
-      "rep_positive": [],
+      "rep_positive": [
+        "覺得很好吃，還到處找它"
+      ],
       "rep_negative": [
-        "外層泡芙皮讓口感不對",
+        "多一層泡芙皮，口感不對勁",
         "只有半個泡芙，份量太少"
       ],
       "product_key": "全家:巴斯克泡芙",
@@ -82661,50 +82664,6 @@
     },
     {
       "brand": "7-11",
-      "product_name": "21plus好食蛋白飯糰拌拌餐",
-      "fair_score": 30.1,
-      "consensus": "一致負評",
-      "confidence": "高",
-      "n_eff": 33.91,
-      "score_std": 0.174,
-      "n_posts": 1,
-      "n_comments": 41,
-      "n_eligible_comments": 34,
-      "n_unique_commenters": 33,
-      "score_weight_sum": 33.3538,
-      "score_weighted_sum": 9.8511315,
-      "score_weight_square_sum": 32.80808802,
-      "positive_weight": 3.0,
-      "neutral_weight": 4.9131,
-      "negative_weight": 25.4407,
-      "contributors": [],
-      "rep_positive": [],
-      "rep_negative": [
-        "沒有蔬菜配料",
-        "份量少，價格也不划算",
-        "配料分開裝，還要自己攪拌"
-      ],
-      "product_key": "7-11:21plus好食蛋白飯糰拌拌餐",
-      "score_mean": 0.2954,
-      "price": 99,
-      "category": "便當",
-      "competitor_mention_count": 1,
-      "competitor_preference_count": 0,
-      "competitor_own_preference_count": 0,
-      "competitor_brands": [
-        "全家"
-      ],
-      "shill_ratio": 0.0,
-      "shill_flag": false,
-      "latest_post_date": "2026-11-27T13:03:58+08:00",
-      "review_excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
-      "review_provisional": false,
-      "post_urls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
-      ]
-    },
-    {
-      "brand": "7-11",
       "product_name": "晶英拿坡里丹麥派",
       "fair_score": 30.1,
       "consensus": "一致負評",
@@ -83275,6 +83234,50 @@
       "review_provisional": false,
       "post_urls": [
         "https://www.ptt.cc/bbs/CVS/M.1732262329.A.3D8.html"
+      ]
+    },
+    {
+      "brand": "7-11",
+      "product_name": "21plus好食蛋白飯糰拌拌餐",
+      "fair_score": 29.3,
+      "consensus": "一致負評",
+      "confidence": "高",
+      "n_eff": 34.91,
+      "score_std": 0.178,
+      "n_posts": 1,
+      "n_comments": 42,
+      "n_eligible_comments": 35,
+      "n_unique_commenters": 34,
+      "score_weight_sum": 34.3538,
+      "score_weighted_sum": 9.8561315,
+      "score_weight_square_sum": 33.80808802,
+      "positive_weight": 3.0,
+      "neutral_weight": 4.9131,
+      "negative_weight": 26.4407,
+      "contributors": [],
+      "rep_positive": [],
+      "rep_negative": [
+        "連配菜都沒有",
+        "份量少，價格高到打折也不想買",
+        "分裝還要自己拌，89元才勉強接受"
+      ],
+      "product_key": "7-11:21plus好食蛋白飯糰拌拌餐",
+      "score_mean": 0.2869,
+      "price": 99,
+      "category": "便當",
+      "competitor_mention_count": 1,
+      "competitor_preference_count": 0,
+      "competitor_own_preference_count": 0,
+      "competitor_brands": [
+        "全家"
+      ],
+      "shill_ratio": 0.0,
+      "shill_flag": false,
+      "latest_post_date": "2026-11-27T13:03:58+08:00",
+      "review_excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
+      "review_provisional": false,
+      "post_urls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
       ]
     },
     {
