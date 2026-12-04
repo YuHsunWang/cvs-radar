@@ -2,7 +2,7 @@ import { Package } from 'lucide-react'
 import { useId, useState } from 'react'
 import ProductDetail from '@/components/ProductDetail'
 import { CATEGORY_ICON, scoreTone } from '@/lib/shelf-label'
-import { Product, comprehensiveScore, displayBrand, displayCategory, isYoutubeOnly, vegetarianShort } from '@/lib/data'
+import { Product, comprehensiveScore, displayBrand, displayCategory, imageSrc, isProductImage, isYoutubeOnly, vegetarianShort } from '@/lib/data'
 
 type ShelfCardProps = {
   product: Product
@@ -20,6 +20,11 @@ export default function ShelfCard({ product, isExpanded, onToggle }: ShelfCardPr
   const category = displayCategory(product.category)
   const CategoryIcon = CATEGORY_ICON[category] ?? Package
   const youtubeOnly = isYoutubeOnly(product)
+  const image = isProductImage(product.image) ? product.image : null
+  const imageKey = JSON.stringify([product.id, product.productName, image])
+  const [imageState, setImageState] = useState({ key: imageKey, broken: false })
+  if (imageState.key !== imageKey) setImageState({ key: imageKey, broken: false })
+  const showThumbnail = image && !isExpanded && !(imageState.key === imageKey && imageState.broken)
   // The excerpt joins one rewrite per post with 「；」; the card shows the first one.
   // A product only YouTube covers has no excerpt, so its newest creator verdict stands in.
   const summary = youtubeOnly ? product.youtube[0].summary : (product.excerpt || '').split('；')[0].trim()
@@ -35,7 +40,20 @@ export default function ShelfCard({ product, isExpanded, onToggle }: ShelfCardPr
       >
         <div className="sl-row">
           <span className="sl-cat" data-cat={category} aria-hidden="true">
-            <CategoryIcon size={24} strokeWidth={1.8} />
+            {showThumbnail ? (
+              <img
+                src={imageSrc(image)}
+                alt=""
+                width={48}
+                height={48}
+                className="sl-card-thumbnail"
+                style={image.rotate ? { transform: `rotate(${image.rotate}deg)` } : undefined}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                onError={() => setImageState({ key: imageKey, broken: true })}
+                ref={(element) => { if (element?.complete && !element.naturalWidth) setImageState({ key: imageKey, broken: true }) }}
+              />
+            ) : <CategoryIcon size={24} strokeWidth={1.8} />}
           </span>
           {/* The icon is aria-hidden and the detail no longer prints the category. */}
           <span className="sr-only">分類：{category}</span>

@@ -366,6 +366,7 @@ body:has(.sl-page:not(.ss-page)) { overflow-x: clip; }
   background: var(--sl-surface-2);
   color: var(--sl-muted);
 }
+.sl-card-thumbnail { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
 .sl-cat[data-cat="正餐"] { background: #fdebdd; color: #b4531a; }
 .sl-cat[data-cat="甜點"] { background: #fce7f3; color: #be185d; }
 .sl-cat[data-cat="冰品"] { background: #e0f2fe; color: #0369a1; }
@@ -576,10 +577,9 @@ body:has(.sl-page:not(.ss-page)) { overflow-x: clip; }
   .sl-searchwrap { order: 2; width: 100%; }
   .sl-shelf { margin-top: 12px; }
   .sl-score { width: 60px; height: 52px; font-size: 26px; }
-  /* Phones: the summary line already tells cards apart, and the tile's width
-     would wrap it. Category stays reachable through the filter sheet. */
-  .sl-cat { display: none; }
-  .sl-row { grid-template-columns: minmax(0, 1fr) auto; }
+  /* Keep the existing category slot available for thumbnails and icon fallbacks. */
+  .sl-cat { width: 40px; height: 40px; }
+  .sl-row { grid-template-columns: auto minmax(0, 1fr) auto; }
   .sl-count .sl-context-button { text-decoration: none; font-size: 14px; }
 
   /* Inline filter bar is replaced by the sheet on phones. */

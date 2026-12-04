@@ -28,7 +28,6 @@ import {
   categoryKeys,
   filterBySearch,
   filterShelf,
-  formatDisplayDate,
   isDataStale,
   isoMonthsAgo,
   sortProducts,
@@ -634,7 +633,7 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
             超商雷達
           </h1>
         </div>
-        <span className="sl-update-date">{initialPayload.generatedAt ? `${formatDisplayDate(initialPayload.generatedAt)} 更新` : '更新時間不明'}</span>
+        <span className="sl-update-date">評分來自 PTT 討論</span>
         <div className="sl-searchwrap">
           <SearchBar
             value={query}
@@ -648,11 +647,6 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
         <TourButton />
         <ThemeToggle />
       </header>
-
-      <section className="sl-hero">
-        {/* No product count here: counts were dropped from the page on purpose (cf87c5c). */}
-        <p className="sl-hero-title">PTT 網友心得整理的超商新品評分</p>
-      </section>
 
       {/* Phones only: one-tap brand and category toggles, so the common filters
           don't sit behind the sheet. The "其他" buckets stay in the sheet. */}
