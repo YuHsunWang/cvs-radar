@@ -103,11 +103,20 @@ describe('reviewed static product images (synthetic fixtures)', () => {
     expect(css).toContain('max-width: 100%; object-fit: contain;')
   })
 
-  it('requests nothing for a collapsed card, so a shelf of cards costs no third-party image load', () => {
+  it('shows a lazy thumbnail in the existing category slot only while collapsed', () => {
     const html = card(product({ image }), false)
-    expect(html).not.toContain('<img')
-    expect(html).not.toContain('images.example')
-    expect(html).toContain('sl-cat')
+    expect(html).toContain('class="sl-card-thumbnail"')
+    expect(html).toContain('src="https://images.example/test-fixture.png"')
+    expect(html).toContain('loading="lazy"')
+    expect(html).toContain('width="48" height="48"')
+    expect(html).not.toContain('sl-product-image')
+    const expanded = card(product({ image }), true)
+    expect(expanded).not.toContain('sl-card-thumbnail')
+    expect(expanded.match(/<img/g)).toHaveLength(1)
+    // Use the same first-party mirror as the detail view on the current base.
+    const mirrored = card(product({ image: { ...image, localSrc: 'images/0123456789abcdef.webp' } }), false)
+    expect(mirrored).toContain('src="/images/0123456789abcdef.webp"')
+    expect(mirrored).not.toContain('images.example')
   })
 
   it('shows the package mark short on the card and in full when opened, and nothing for unmarked products', () => {
@@ -346,7 +355,8 @@ describe('truthful shelf results', () => {
     expect(html).not.toContain('項商品')
     expect(html).not.toContain('篩選 0')
     expect(html).toContain('沒有符合條件的商品')
-    expect(html).toContain('更新時間不明')
+    expect(html).toContain('<span class="sl-update-date">評分來自 PTT 討論</span>')
+    expect(html).not.toContain('更新時間不明')
     expect(html).not.toContain('2026/09/08')
     expect(html).not.toContain('上架更新')
   })
