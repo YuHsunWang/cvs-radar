@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:38:28+08:00",
+  "generatedAt": "2026-12-07T02:21:27+08:00",
   "siteBuiltAt": "2026-08-25T01:15:01.401105+00:00",
   "products": [
     {
@@ -90949,50 +90949,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::21plus好食蛋白飯糰拌拌餐",
-      "brand": "7-11",
-      "productName": "21plus好食蛋白飯糰拌拌餐",
-      "price": 99,
-      "category": "便當",
-      "fairScore": 29,
-      "recommendationScore": 16,
-      "consensus": "一致負評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 34,
-      "rawComments": 42,
-      "eligibleComments": 35,
-      "uniqueEligibleCommenters": 34,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 9,
-      "neutralPct": 14,
-      "negativePct": 77,
-      "likes": [],
-      "cautions": [
-        "連配菜都沒有",
-        "份量少，價格高到打折也不想買",
-        "分裝還要自己拌，89元才勉強接受"
-      ],
-      "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
-      ],
-      "latestDate": "2026-11-27",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.mopix.cc/eMb1X3.jpg",
-        "localSrc": "images/2f475a6024f99cd0.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::品客巴西窯烤胡桃木醬燒",
       "brand": "7-11",
       "productName": "品客巴西窯烤胡桃木醬燒",
@@ -91360,6 +91316,50 @@
         "imageUrl": "https://i.meee.com.tw/S92yxKn.jpg",
         "localSrc": "images/1f2dba3fac49ab05.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1725172986.A.2DB.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::21plus好食蛋白飯糰拌拌餐",
+      "brand": "7-11",
+      "productName": "21plus好食蛋白飯糰拌拌餐",
+      "price": 99,
+      "category": "便當",
+      "fairScore": 29,
+      "recommendationScore": 15,
+      "consensus": "一致負評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 35,
+      "rawComments": 43,
+      "eligibleComments": 36,
+      "uniqueEligibleCommenters": 35,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 8,
+      "neutralPct": 14,
+      "negativePct": 78,
+      "likes": [],
+      "cautions": [
+        "餐點沒有蔬菜",
+        "份量少，價格不值",
+        "分開裝要自行攪拌，89元才勉強接受"
+      ],
+      "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
+      ],
+      "latestDate": "2026-11-27",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.mopix.cc/eMb1X3.jpg",
+        "localSrc": "images/2f475a6024f99cd0.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html",
         "sourceKind": "ptt",
         "rotate": 0
       },

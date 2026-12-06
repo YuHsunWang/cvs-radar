@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:38:28+08:00",
+  "generated_at": "2026-12-07T02:21:27+08:00",
   "reports": [
     {
       "brand": "全家",
@@ -83238,50 +83238,6 @@
     },
     {
       "brand": "7-11",
-      "product_name": "21plus好食蛋白飯糰拌拌餐",
-      "fair_score": 29.3,
-      "consensus": "一致負評",
-      "confidence": "高",
-      "n_eff": 34.91,
-      "score_std": 0.178,
-      "n_posts": 1,
-      "n_comments": 42,
-      "n_eligible_comments": 35,
-      "n_unique_commenters": 34,
-      "score_weight_sum": 34.3538,
-      "score_weighted_sum": 9.8561315,
-      "score_weight_square_sum": 33.80808802,
-      "positive_weight": 3.0,
-      "neutral_weight": 4.9131,
-      "negative_weight": 26.4407,
-      "contributors": [],
-      "rep_positive": [],
-      "rep_negative": [
-        "連配菜都沒有",
-        "份量少，價格高到打折也不想買",
-        "分裝還要自己拌，89元才勉強接受"
-      ],
-      "product_key": "7-11:21plus好食蛋白飯糰拌拌餐",
-      "score_mean": 0.2869,
-      "price": 99,
-      "category": "便當",
-      "competitor_mention_count": 1,
-      "competitor_preference_count": 0,
-      "competitor_own_preference_count": 0,
-      "competitor_brands": [
-        "全家"
-      ],
-      "shill_ratio": 0.0,
-      "shill_flag": false,
-      "latest_post_date": "2026-11-27T13:03:58+08:00",
-      "review_excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
-      "review_provisional": false,
-      "post_urls": [
-        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
-      ]
-    },
-    {
-      "brand": "7-11",
       "product_name": "品客巴西窯烤胡桃木醬燒",
       "fair_score": 29.3,
       "consensus": "一致負評",
@@ -83623,6 +83579,50 @@
       "review_provisional": false,
       "post_urls": [
         "https://www.ptt.cc/bbs/CVS/M.1725172986.A.2DB.html"
+      ]
+    },
+    {
+      "brand": "7-11",
+      "product_name": "21plus好食蛋白飯糰拌拌餐",
+      "fair_score": 28.9,
+      "consensus": "一致負評",
+      "confidence": "高",
+      "n_eff": 35.91,
+      "score_std": 0.177,
+      "n_posts": 1,
+      "n_comments": 43,
+      "n_eligible_comments": 36,
+      "n_unique_commenters": 35,
+      "score_weight_sum": 35.3538,
+      "score_weighted_sum": 9.9911315,
+      "score_weight_square_sum": 34.80808802,
+      "positive_weight": 3.0,
+      "neutral_weight": 4.9131,
+      "negative_weight": 27.4407,
+      "contributors": [],
+      "rep_positive": [],
+      "rep_negative": [
+        "餐點沒有蔬菜",
+        "份量少，價格不值",
+        "分開裝要自行攪拌，89元才勉強接受"
+      ],
+      "product_key": "7-11:21plus好食蛋白飯糰拌拌餐",
+      "score_mean": 0.2826,
+      "price": 99,
+      "category": "便當",
+      "competitor_mention_count": 1,
+      "competitor_preference_count": 0,
+      "competitor_own_preference_count": 0,
+      "competitor_brands": [
+        "全家"
+      ],
+      "shill_ratio": 0.0,
+      "shill_flag": false,
+      "latest_post_date": "2026-11-27T13:03:58+08:00",
+      "review_excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
+      "review_provisional": false,
+      "post_urls": [
+        "https://www.ptt.cc/bbs/CVS/M.1795755840.A.DBA.html"
       ]
     },
     {
