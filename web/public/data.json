@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:21:27+08:00",
+  "generatedAt": "2026-12-08T02:20:49+08:00",
   "siteBuiltAt": "2026-08-25T01:15:01.401105+00:00",
   "products": [
     {
@@ -21717,6 +21717,51 @@
       "vegetarian": null
     },
     {
+      "id": "7-11::法式白醬洋芋",
+      "brand": "7-11",
+      "productName": "法式白醬洋芋",
+      "price": 38,
+      "category": "便當",
+      "fairScore": 66,
+      "recommendationScore": 76,
+      "consensus": "一致好評",
+      "confidence": "中",
+      "nPosts": 1,
+      "nComments": 5,
+      "rawComments": 7,
+      "eligibleComments": 5,
+      "uniqueEligibleCommenters": 5,
+      "independentThreads": 1,
+      "volumeLevel": "中等",
+      "positivePct": 48,
+      "neutralPct": 36,
+      "negativePct": 16,
+      "likes": [
+        "味道香，吃起來好吃"
+      ],
+      "cautions": [
+        "吃到後面有點膩",
+        "這款不算好買"
+      ],
+      "excerpt": "醬汁濃、整體好吃但吃到後面偏膩",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1770477720.A.038.html"
+      ],
+      "latestDate": "2026-02-07",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://www.7-11.com.tw/freshfoods/19_star/images/star_338.png",
+        "localSrc": "images/a71c3c46a5058d75.webp",
+        "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/19_star/index.aspx",
+        "sourceKind": "official_retailer",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
       "id": "7-11::頌丹樂泰式打拋豬飯糰",
       "brand": "7-11",
       "productName": "頌丹樂泰式打拋豬飯糰",
@@ -21915,51 +21960,6 @@
         "localSrc": "images/e15f6bd27392d35e.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1732509944.A.FDC.html",
         "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
-      "id": "7-11::法式白醬洋芋",
-      "brand": "7-11",
-      "productName": "法式白醬洋芋",
-      "price": 38,
-      "category": "便當",
-      "fairScore": 65,
-      "recommendationScore": 76,
-      "consensus": "一致好評",
-      "confidence": "中",
-      "nPosts": 1,
-      "nComments": 5,
-      "rawComments": 7,
-      "eligibleComments": 5,
-      "uniqueEligibleCommenters": 5,
-      "independentThreads": 1,
-      "volumeLevel": "中等",
-      "positivePct": 48,
-      "neutralPct": 36,
-      "negativePct": 16,
-      "likes": [
-        "味道香，吃起來好吃"
-      ],
-      "cautions": [
-        "吃到後面有點膩",
-        "這款不算好買"
-      ],
-      "excerpt": "醬汁濃、整體好吃但吃到後面偏膩",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1770477720.A.038.html"
-      ],
-      "latestDate": "2026-02-07",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://www.7-11.com.tw/freshfoods/19_star/images/star_338.png",
-        "localSrc": "images/a71c3c46a5058d75.webp",
-        "sourcePageUrl": "https://www.7-11.com.tw/freshfoods/19_star/index.aspx",
-        "sourceKind": "official_retailer",
         "rotate": 0
       },
       "vegetarian": null
@@ -46073,60 +46073,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::抹茶紅豆奶霜鬆餅",
-      "brand": "7-11",
-      "productName": "抹茶紅豆奶霜鬆餅",
-      "price": 42,
-      "category": "甜點",
-      "fairScore": 56,
-      "recommendationScore": null,
-      "consensus": "褒貶不一",
-      "confidence": "低",
-      "nPosts": 2,
-      "nComments": 3,
-      "rawComments": 8,
-      "eligibleComments": 3,
-      "uniqueEligibleCommenters": 3,
-      "independentThreads": 2,
-      "volumeLevel": "中等",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [
-        "奶霜帶來滑順口感",
-        "份量不少，適合當點心"
-      ],
-      "cautions": [
-        "抹茶味不明顯"
-      ],
-      "excerpt": "紅豆集中中間，奶霜滑順，整體口感合拍；抹茶味低、紅豆餡少，口感偏乾",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1774182598.A.2D2.html",
-        "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html"
-      ],
-      "latestDate": "2026-07-07",
-      "youtube": [
-        {
-          "channel": "prettyhappyfatty",
-          "summary": "鬆餅偏乾，抹茶與奶霜不明顯，紅豆味較突出",
-          "score": "4/10",
-          "url": "https://www.youtube.com/watch?v=jWMjc588GqU&t=21s",
-          "date": "2026-04-05"
-        }
-      ],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/899480906958131034.jpg",
-        "localSrc": "images/b77691c4a508b828.webp",
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "7-11::茅根涼茶",
       "brand": "7-11",
       "productName": "茅根涼茶",
@@ -46470,6 +46416,60 @@
         "imageUrl": "https://i.imgur.com/p3VpS3c.jpeg",
         "localSrc": "images/7f1b4fae4fc38f09.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1772633676.A.12D.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::抹茶紅豆奶霜鬆餅",
+      "brand": "7-11",
+      "productName": "抹茶紅豆奶霜鬆餅",
+      "price": 42,
+      "category": "甜點",
+      "fairScore": 56,
+      "recommendationScore": null,
+      "consensus": "褒貶不一",
+      "confidence": "低",
+      "nPosts": 2,
+      "nComments": 3,
+      "rawComments": 8,
+      "eligibleComments": 3,
+      "uniqueEligibleCommenters": 3,
+      "independentThreads": 2,
+      "volumeLevel": "中等",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [
+        "奶霜帶來滑順口感",
+        "份量不少，適合當點心"
+      ],
+      "cautions": [
+        "抹茶味不明顯"
+      ],
+      "excerpt": "紅豆集中中間，奶霜滑順，整體口感合拍；抹茶味低、紅豆餡少，口感偏乾",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1774182598.A.2D2.html",
+        "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html"
+      ],
+      "latestDate": "2026-07-07",
+      "youtube": [
+        {
+          "channel": "prettyhappyfatty",
+          "summary": "鬆餅偏乾，抹茶與奶霜不明顯，紅豆味較突出",
+          "score": "4/10",
+          "url": "https://www.youtube.com/watch?v=jWMjc588GqU&t=21s",
+          "date": "2026-04-05"
+        }
+      ],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://pimg.1px.tw/blog/dressingfrad/album/303510220/899480906958131034.jpg",
+        "localSrc": "images/b77691c4a508b828.webp",
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1783390157.A.3D5.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
@@ -91333,7 +91333,7 @@
       "confidence": "中",
       "nPosts": 1,
       "nComments": 35,
-      "rawComments": 43,
+      "rawComments": 44,
       "eligibleComments": 36,
       "uniqueEligibleCommenters": 35,
       "independentThreads": 1,
@@ -91341,11 +91341,13 @@
       "positivePct": 8,
       "neutralPct": 14,
       "negativePct": 78,
-      "likes": [],
+      "likes": [
+        "內容物都是喜歡的料"
+      ],
       "cautions": [
-        "餐點沒有蔬菜",
-        "份量少，價格不值",
-        "分開裝要自行攪拌，89元才勉強接受"
+        "連青花菜都沒有",
+        "分開裝還要自己攪拌",
+        "份量和價格不符，打五折也不買"
       ],
       "excerpt": "份量少、飯糰偏硬，肉普通，99元太坑",
       "reviewProvisional": false,
@@ -115017,50 +115019,6 @@
       "vegetarian": null
     },
     {
-      "id": "7-11::宇治抹茶冰浮咖啡",
-      "brand": "7-11",
-      "productName": "宇治抹茶冰浮咖啡",
-      "price": 99,
-      "category": "飲料",
-      "fairScore": 49,
-      "recommendationScore": null,
-      "consensus": "資料不足",
-      "confidence": "低",
-      "nPosts": 1,
-      "nComments": 1,
-      "rawComments": 1,
-      "eligibleComments": 1,
-      "uniqueEligibleCommenters": 1,
-      "independentThreads": 1,
-      "volumeLevel": "不足",
-      "positivePct": null,
-      "neutralPct": null,
-      "negativePct": null,
-      "likes": [],
-      "cautions": [
-        "實際成品偏小",
-        "冰淇淋和咖啡擠在一起，容易滿出",
-        "不太甜但不太好喝，貴且不回購"
-      ],
-      "excerpt": "不甜但不太好喝，價格高不回購",
-      "reviewProvisional": false,
-      "postUrls": [
-        "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html"
-      ],
-      "latestDate": "2026-12-02",
-      "youtube": [],
-      "kcal": null,
-      "nutrition": null,
-      "image": {
-        "imageUrl": "https://i.ibb.co/rRgQrMrp/508865.jpg",
-        "localSrc": null,
-        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html",
-        "sourceKind": "ptt",
-        "rotate": 0
-      },
-      "vegetarian": null
-    },
-    {
       "id": "全家::維也納風味熱狗",
       "brand": "全家",
       "productName": "維也納風味熱狗",
@@ -115098,6 +115056,48 @@
         "imageUrl": "https://i.imgur.com/ZXfwp5q.jpg",
         "localSrc": "images/d60b1af3cf26c37b.webp",
         "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1729943336.A.2E2.html",
+        "sourceKind": "ptt",
+        "rotate": 0
+      },
+      "vegetarian": null
+    },
+    {
+      "id": "7-11::宇治抹茶冰浮咖啡",
+      "brand": "7-11",
+      "productName": "宇治抹茶冰浮咖啡",
+      "price": 99,
+      "category": "飲料",
+      "fairScore": 49,
+      "recommendationScore": null,
+      "consensus": "資料不足",
+      "confidence": "低",
+      "nPosts": 1,
+      "nComments": 2,
+      "rawComments": 2,
+      "eligibleComments": 2,
+      "uniqueEligibleCommenters": 2,
+      "independentThreads": 1,
+      "volumeLevel": "不足",
+      "positivePct": null,
+      "neutralPct": null,
+      "negativePct": null,
+      "likes": [],
+      "cautions": [
+        "實際看起來像中杯"
+      ],
+      "excerpt": "不甜但不太好喝，價格高不回購",
+      "reviewProvisional": false,
+      "postUrls": [
+        "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html"
+      ],
+      "latestDate": "2026-12-02",
+      "youtube": [],
+      "kcal": null,
+      "nutrition": null,
+      "image": {
+        "imageUrl": "https://i.ibb.co/rRgQrMrp/508865.jpg",
+        "localSrc": null,
+        "sourcePageUrl": "https://www.ptt.cc/bbs/CVS/M.1796218559.A.2FE.html",
         "sourceKind": "ptt",
         "rotate": 0
       },
