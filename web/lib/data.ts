@@ -33,6 +33,9 @@ export type Product = {
   vegetarian: string | null
   // Creators' spoken verdicts from taste-test videos, newest first; [] for most products.
   youtube: YoutubeReview[]
+  // Share of shelf views in the last 30 days that opened this card (GA4); null
+  // below 30 views. Leads the default 近期推薦 order (cvs_radar/click_rate.py).
+  clickRate: number | null
 }
 
 export type YoutubeReview = {
@@ -298,11 +301,10 @@ export function sortProducts(products: Product[], sortKey: SortKey): Product[] {
     let difference = 0
 
     if (sortKey === 'recentRecommendationDesc') {
-      difference = compareNullableNumbers(
-        recentRecommendationScore(a),
-        recentRecommendationScore(b),
-        true,
-      )
+      // What shoppers open most goes first; products without enough views
+      // follow in the score order this sort used before.
+      difference = compareNullableNumbers(a.clickRate, b.clickRate, true)
+        || compareNullableNumbers(recentRecommendationScore(a), recentRecommendationScore(b), true)
     } else if (sortKey === 'discussionHeatDesc') {
       difference = compareNullableNumbers(discussionHeat(a), discussionHeat(b), true)
     } else {

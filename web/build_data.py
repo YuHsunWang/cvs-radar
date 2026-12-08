@@ -20,6 +20,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from cvs_radar.app_helpers import consensus_distribution, volume_label  # noqa: E402
+from cvs_radar.click_rate import click_rate, load_click_counts  # noqa: E402
 from cvs_radar.config import SCORING  # noqa: E402
 from cvs_radar.official_kcal import load_lookup as load_kcal_lookup  # noqa: E402
 from cvs_radar.official_nutrition import NUTRIENTS, load_nutrition_lookup  # noqa: E402
@@ -589,7 +590,7 @@ def validate_payload(payload: dict[str, Any]) -> None:
         "eligibleComments", "uniqueEligibleCommenters", "independentThreads",
         "volumeLevel", "positivePct",
         "neutralPct", "negativePct", "likes", "cautions", "excerpt", "reviewProvisional", "postUrls", "latestDate",
-        "kcal", "nutrition", "image", "vegetarian", "youtube",
+        "kcal", "nutrition", "image", "vegetarian", "youtube", "clickRate",
     }
     for index, product in enumerate(payload["products"]):
         if not isinstance(product, dict) or set(product) != required_fields:
@@ -607,6 +608,9 @@ def validate_payload(payload: dict[str, Any]) -> None:
             raise ValueError(f"public payload product {index} has an invalid vegetarian label")
         if not valid_youtube(product["youtube"]):
             raise ValueError(f"public payload product {index} has invalid YouTube reviews")
+        rate = product["clickRate"]
+        if rate is not None and not (isinstance(rate, float) and 0 <= rate <= 1):
+            raise ValueError(f"public payload product {index} has an invalid click rate")
         if not isinstance(product["reviewProvisional"], bool):
             raise ValueError(f"public payload product {index} has invalid excerpt provenance")
         count_fields = (
@@ -693,11 +697,14 @@ def main(
     nutrition_lookup = load_nutrition_lookup(kcal_lookup)
     images = load_product_images(PRODUCT_IMAGES_PATH)
     vegetarian = load_vegetarian_labels(VEGETARIAN_PATH)
+    clicks = load_click_counts()
     for product in products:
         product["kcal"] = kcal_lookup.kcal_for(product["brand"], product["productName"])
         product["nutrition"] = nutrition_lookup.nutrition_for(product["brand"], product["productName"])
         product["image"] = images.get(product["id"])
         product["vegetarian"] = vegetarian.get(product["id"])
+        count = clicks.get(product["id"])
+        product["clickRate"] = click_rate(count.views, count.clicks) if count else None
     assert_no_product_collapse(existing_product_count(output), len(products))
     generated_at, site_built_at_iso = resolve_data_timestamps(source, site_built_at)
     payload = {

@@ -110,7 +110,7 @@ function product(overrides: Partial<Product>): Product {
     postUrls: [],
     latestDate: '2026-06-15',
     kcal: null,
-    nutrition: null, image: null, vegetarian: null, youtube: [],
+    nutrition: null, image: null, vegetarian: null, youtube: [], clickRate: null,
     ...overrides,
   }
 }
@@ -361,6 +361,20 @@ describe('sortProducts', () => {
     ['comprehensiveAsc', ['b', 'c', 'a']],
   ] as const)('sorts %s in the requested direction', (sortKey, expected) => {
     expect(sortProducts(products, sortKey).map(({ id }) => id)).toEqual(expected)
+  })
+
+  it('puts what shoppers open most first, then the rest by score', () => {
+    // The owner replaced 近期推薦's order with click rate on 2026-12-08; a
+    // product without enough views must not jump a ranked one on score alone.
+    const shelf = [
+      product({ id: 'top-score', recommendationScore: 95, clickRate: null }),
+      product({ id: 'opened-less', recommendationScore: 60, clickRate: 0.1 }),
+      product({ id: 'opened-most', recommendationScore: 50, clickRate: 0.4 }),
+      product({ id: 'low-score', recommendationScore: 40, clickRate: null }),
+    ]
+    expect(sortProducts(shelf, 'recentRecommendationDesc').map(({ id }) => id)).toEqual([
+      'opened-most', 'opened-less', 'top-score', 'low-score',
+    ])
   })
 
   it('boosts more-discussed products when score and recency are equal', () => {
