@@ -24,7 +24,7 @@ def ptt_product(product_id: str) -> dict:
 
 def publishable(products: list[dict]) -> dict:
     for product in products:
-        product.update(kcal=None, nutrition=None, image=None, vegetarian=None)
+        product.update(kcal=None, nutrition=None, image=None, vegetarian=None, clickRate=None)
     return {"generatedAt": "2026-11-23T00:00:00+00:00", "siteBuiltAt": "2026-11-23T00:00:00+00:00", "products": products}
 
 

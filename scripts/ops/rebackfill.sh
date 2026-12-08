@@ -256,6 +256,15 @@ python3 scripts/download_product_images.py 2>&1 | tail -1 \
 # committed CSVs as they were. Transcribing is local CPU work (~1x video length).
 python3 scripts/youtube_reviews.py 2>&1 | tail -8 \
   || log "WARN: YouTube review step failed; publishing without new YouTube reviews"
+# Shelf views and clicks per product from GA4, for the default 近期推薦 order
+# (cvs_radar/click_rate.py). Optional like the steps above: without the key it
+# skips, and on failure yesterday's ga_item_clicks.csv stays. The key and the
+# property id live outside the repo, in $GA_ENV as export lines.
+GA_ENV="${GA_ENV:-$HOME/.config/cvs-radar/ga4.env}"
+# shellcheck source=/dev/null
+[ -f "$GA_ENV" ] && . "$GA_ENV"
+python3 scripts/fetch_ga_clicks.py 2>&1 | tail -1 \
+  || log "WARN: GA4 click fetch failed; ranking with yesterday's counts"
 python3 web/build_data.py 2>&1 | tail -1 || die "build_data"
 
 # Photo candidates for image-less products, written outside the repo for a
@@ -279,8 +288,8 @@ if [ "$DO_COMMIT" = "1" ]; then
           data/labels/official_kcal.csv \
           data/labels/official_nutrition.csv \
           data/results.json web/public/data.json || die "git add"
-  # Created by the first YouTube run; `git add` of a missing path would abort the add.
-  for f in data/labels/youtube_reviews.csv data/labels/youtube_videos.csv; do
+  # Created by the first YouTube / GA4 run; `git add` of a missing path would abort the add.
+  for f in data/labels/youtube_reviews.csv data/labels/youtube_videos.csv data/labels/ga_item_clicks.csv; do
     [ -f "$f" ] && git add "$f"
   done
   # The folder, not a file list: this also stages copies deleted by a takedown.

@@ -57,7 +57,7 @@ function product(overrides: Partial<Product> = {}): Product {
     rawComments: 2, eligibleComments: 2, uniqueEligibleCommenters: 2,
     independentThreads: 1, volumeLevel: '中等', positivePct: 60,
     neutralPct: 20, negativePct: 20, likes: [], cautions: [], excerpt: '',
-    reviewProvisional: false, postUrls: [], latestDate: '2026-06-15', kcal: null, nutrition: null, image: null, vegetarian: null, youtube: [],
+    reviewProvisional: false, postUrls: [], latestDate: '2026-06-15', kcal: null, nutrition: null, image: null, vegetarian: null, youtube: [], clickRate: null,
     ...overrides,
   }
 }

@@ -30,6 +30,9 @@ nlp-optional = [
 labeling = [
   "typesafe-sdk>=0.7,<1",
 ]
+ga = [
+  "google-analytics-data>=0.18,<1",
+]
 dev = [
   "httpx>=0.27,<1",
   "pytest>=8,<10",
