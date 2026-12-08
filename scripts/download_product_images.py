@@ -6,6 +6,10 @@ data/labels/product_images.csv once, as a 640px WebP, and deletes saved copies
 no enabled row points at any more (a takedown must take our copy down too).
 A photo that fails to download keeps being served from its original URL.
 
+It also saves the official photo of every product on the new-products page
+(web/public/images/new, 160px: the card shows it at 48px). Those are kept after
+the product leaves the page; the repo owner chose that on 2026-12-08.
+
 Needs Pillow, so it runs on the cron machine, not in CI.
 """
 
@@ -21,10 +25,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from web.product_images import IMAGES_DIR, load_product_images, local_image_name  # noqa: E402
+from cvs_radar.official_catalog import load_catalog, new_products  # noqa: E402
+from web.product_images import IMAGES_DIR, NEW_IMAGES_DIR, load_product_images, local_image_name  # noqa: E402
 
 MAX_BYTES = 20_000_000
 SIZE = 640  # two pixels per CSS pixel on the 320px-wide card
+NEW_SIZE = 160  # a 48px thumbnail at up to 3x
 
 
 def fetch(url: str) -> bytes:
@@ -39,7 +45,7 @@ def fetch(url: str) -> bytes:
     return data
 
 
-def to_webp(data: bytes) -> bytes:
+def to_webp(data: bytes, size: int = SIZE) -> bytes:
     from PIL import Image, ImageOps
 
     image = Image.open(io.BytesIO(data))
@@ -48,15 +54,15 @@ def to_webp(data: bytes) -> bytes:
     image = ImageOps.exif_transpose(image)
     if image.mode not in ("RGB", "RGBA"):
         image = image.convert("RGBA" if "A" in image.getbands() or "transparency" in image.info else "RGB")
-    image.thumbnail((SIZE, SIZE))
+    image.thumbnail((size, size))
     out = io.BytesIO()
     image.save(out, "WEBP", quality=78, method=6)
     return out.getvalue()
 
 
-def save(url: str, dest: Path) -> str | None:
+def save(url: str, dest: Path, size: int = SIZE) -> str | None:
     try:
-        webp = to_webp(fetch(url))
+        webp = to_webp(fetch(url), size)
     except Exception as error:  # one bad photo must not stop the rest
         return f"{url}: {type(error).__name__} {error}"
     tmp = dest.with_suffix(".tmp")
@@ -79,7 +85,24 @@ def main() -> int:
     for error in errors:
         print(f"[images] FAILED {error}", file=sys.stderr)
     print(f"[images] saved={len(todo) - len(errors)} failed={len(errors)} removed={len(removed)} total={len(wanted)}")
+    save_new_photos()
     return 0
+
+
+def save_new_photos() -> None:
+    """Photos for today's new-products page; build_data links each one saved."""
+    catalog = load_catalog()
+    if catalog is None:
+        return
+    NEW_IMAGES_DIR.mkdir(parents=True, exist_ok=True)
+    urls = {row["image_url"] for row in new_products(catalog)[1] if row.get("image_url")}
+    todo = [(url, NEW_IMAGES_DIR / local_image_name(url), NEW_SIZE) for url in sorted(urls)
+            if not (NEW_IMAGES_DIR / local_image_name(url)).is_file()]
+    with ThreadPoolExecutor(8) as pool:
+        errors = [error for error in pool.map(lambda job: save(*job), todo) if error]
+    # A FamilyMart photo is often not up on the day the product is listed; it is
+    # retried tomorrow, and the page uses the original URL meanwhile.
+    print(f"[new-images] saved={len(todo) - len(errors)} missing={len(errors)} total={len(urls)}")
 
 
 if __name__ == "__main__":

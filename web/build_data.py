@@ -29,7 +29,7 @@ from cvs_radar.product_categories import resolve_category  # noqa: E402
 from cvs_radar.scoring._common import _FULL_URL_RE  # noqa: E402
 from cvs_radar.store import load_results  # noqa: E402
 from cvs_radar.youtube_reviews import load_reviews as load_youtube_reviews, public_review  # noqa: E402
-from web.product_images import PTT_POST, load_product_images, valid_image  # noqa: E402
+from web.product_images import NEW_IMAGES_DIR, PTT_POST, load_product_images, local_image_name, valid_image  # noqa: E402
 
 
 PRODUCT_OVERRIDES_PATH = ROOT / "data" / "labels" / "product_overrides.csv"
@@ -668,9 +668,12 @@ def build_new_payload(
     products: list[dict[str, Any]],
     catalog: list[dict[str, str]],
     matches: dict[str, dict[str, str]],
+    images_dir: Path = NEW_IMAGES_DIR,
 ) -> dict[str, Any]:
     """The new-products page: catalogue rows first seen recently, each linked
-    to the reviewed product of the same name when exactly one exists."""
+    to the reviewed product of the same name when exactly one exists. A photo
+    we saved (scripts/download_product_images.py) is served instead of the
+    chain's own URL."""
     by_name: dict[tuple[str, str], set[str]] = {}
     for product in products:
         by_name.setdefault(catalog_key(product["brand"], product["productName"]), set()).add(product["id"])
@@ -688,11 +691,17 @@ def build_new_payload(
             "name": row["official_name"],
             "price": int(row["price"]) if row.get("price") else None,
             "kcal": int(row["kcal"]) if row.get("kcal") else None,
-            "image": row.get("image_url") or None,
+            "image": new_image(row.get("image_url") or None, images_dir),
             "firstSeen": row["first_seen"],
             "productId": next(iter(linked)) if len(linked) == 1 else None,
         })
     return {"asOf": as_of, "windowDays": NEW_WINDOW_DAYS, "items": items}
+
+
+def new_image(url: str | None, images_dir: Path) -> str | None:
+    if url and (images_dir / local_image_name(url)).is_file():
+        return f"images/new/{local_image_name(url)}"
+    return url
 
 
 def write_new_json(output: Path, payload: dict[str, Any]) -> None:

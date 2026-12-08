@@ -122,9 +122,10 @@ def merge_catalog(
 ) -> list[dict[str, str]]:
     """Add new rows, refresh listed ones, keep delisted ones.
 
-    With no existing file, a row's first_seen comes from the calorie cache when
-    it has one there and is blank otherwise: being listed on the first run says
-    nothing about when the product launched.
+    A row's first_seen comes from the calorie cache when it has one there. Else
+    it is blank on the first run (being listed then says nothing about when the
+    product launched) and today on later runs. The cache is read on later runs
+    too: a product delisted on the first run that comes back is not new.
     """
     kcal = {(item.brand, item.official_name): item.kcal for item in kcal_items}
     bootstrap = existing is None
@@ -134,7 +135,7 @@ def merge_catalog(
         key = (item.brand, item.official_name)
         row = rows.get(key)
         if row is None:
-            first_seen = history.get(key, "") if bootstrap else today
+            first_seen = history.get(key, "" if bootstrap else today)
             row = {"brand": item.brand, "official_name": item.official_name, "first_seen": first_seen}
         row.update(
             price="" if item.price is None else str(item.price),

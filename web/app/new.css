@@ -1,66 +1,12 @@
-/* New-products page (/new/). Builds on shelf.css and soft-serve.css. */
-.np-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
-  gap: 12px;
-  margin-top: 12px;
+/* New-products page (/new/). Reuses the homepage's cards and header from shelf.css. */
+.np-page .sl-sign .sl-theme-toggle { margin-left: auto; }
+.np-brands { margin: 18px 0 0; }
+.np-week { margin-top: 22px; }
+.np-week-title { margin: 0 2px; font-size: 15px; font-weight: 700; color: var(--sl-ink); }
+.np-week .sl-shelf { margin-top: 10px; }
+/* The empty score box says 未評 in words, smaller than a number. */
+.sl-score.np-unrated { font-size: 15px; font-weight: 700; letter-spacing: 0; }
+@media (max-width: 640px) {
+  .np-brands { margin-top: 14px; }
+  .np-week { margin-top: 18px; }
 }
-
-.np-card {
-  display: flex;
-  flex-direction: column;
-  background: var(--sl-surface-2);
-  border: 1px solid var(--sl-hair);
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.np-photo {
-  aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-  background: #fff;
-}
-.np-photo img { width: 100%; height: 100%; object-fit: contain; }
-
-.np-body { display: flex; flex-direction: column; gap: 4px; padding: 10px 11px 12px; flex: 1; }
-.np-meta {
-  display: flex;
-  justify-content: space-between;
-  gap: 6px;
-  font-family: var(--sl-mono);
-  font-size: 11px;
-  color: var(--sl-muted);
-}
-.np-brand { color: var(--sl-accent); font-weight: 700; }
-.np-name { font-size: 14px; font-weight: 700; line-height: 1.35; color: var(--sl-ink); }
-.np-price { font-size: 12px; color: var(--sl-soft); }
-
-.np-review {
-  margin-top: auto;
-  display: flex;
-  align-items: baseline;
-  gap: 7px;
-  padding-top: 6px;
-  color: var(--sl-ink);
-  text-decoration: none;
-}
-.np-review:hover .np-excerpt { text-decoration: underline; }
-.np-score { font-size: 18px; font-weight: 800; flex: none; }
-.np-excerpt {
-  font-size: 12px;
-  line-height: 1.4;
-  color: var(--sl-soft);
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.np-noreview { margin-top: auto; padding-top: 6px; font-size: 12px; color: var(--sl-na); }
-
-.np-t-good { color: var(--sl-good); }
-.np-t-mid { color: var(--sl-mid); }
-.np-t-low { color: var(--sl-low); }
-.np-t-na { color: var(--sl-na); font-size: 13px; }
-
-.np-note { margin: 28px 2px 8px; font-size: 12px; line-height: 1.6; color: var(--sl-muted); }

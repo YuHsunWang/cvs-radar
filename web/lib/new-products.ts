@@ -60,3 +60,17 @@ export function shortDate(date: string): string {
   const day = utcDay(date)
   return `${day.getUTCMonth() + 1}/${day.getUTCDate()}`
 }
+
+/** "本週 12/7–12/13" or "上週 …" relative to the data date; older weeks keep the bare range. */
+export function weekHeading(label: string, asOf: string | null): string {
+  if (!asOf) return label
+  if (label === weekLabel(asOf)) return `本週 ${label}`
+  const lastWeek = new Date(utcDay(asOf).getTime() - 7 * 86_400_000).toISOString().slice(0, 10)
+  if (label === weekLabel(lastWeek)) return `上週 ${label}`
+  return label
+}
+
+/** Our saved copy ("images/new/…") is served from this site; anything else is the chain's URL. */
+export function newImageSrc(image: string): string {
+  return image.startsWith('images/') ? `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/${image}` : image
+}

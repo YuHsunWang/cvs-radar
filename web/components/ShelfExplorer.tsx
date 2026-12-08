@@ -1,10 +1,10 @@
 'use client'
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from 'react'
-import Link from 'next/link'
 import { SlidersHorizontal, X } from 'lucide-react'
 import SearchBar from '@/components/SearchBar'
 import ShelfCard from '@/components/ShelfCard'
+import SiteTabs from '@/components/SiteTabs'
 import InstallButton from '@/components/InstallButton'
 import TourButton, { startTour, tourSeen } from '@/components/SiteTour'
 import ThemeToggle from '@/components/ThemeToggle'
@@ -634,6 +634,7 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
             超商雷達
           </h1>
         </div>
+        <SiteTabs current="shelf" placement="top" />
         <span className="sl-update-date">評分來自 PTT 討論</span>
         <div className="sl-searchwrap">
           <SearchBar
@@ -644,9 +645,6 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
             }}
           />
         </div>
-        <Link href="/new/" className="sl-newlink">
-          新品
-        </Link>
         <InstallButton />
         <TourButton />
         <ThemeToggle />
@@ -773,6 +771,8 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
         <span>排序・篩選</span>
         {activeFilterCount > 0 ? <span className="sl-fab-badge">{activeFilterCount}</span> : null}
       </button>
+
+      <SiteTabs current="shelf" placement="bottom" />
 
       {sheetOpen ? (
         <div className={`sl-sheet-backdrop${sheetClosing ? ' sl-closing' : ''}`} onClick={closeSheet}>

@@ -10,6 +10,7 @@ from cvs_radar.official_catalog import (
 )
 from cvs_radar.official_kcal import OfficialItem
 from web.build_data import build_new_payload
+from web.product_images import local_image_name
 
 # Shape of the live feed on 2026-12-08: most items state no calories.
 SEVEN_XML = """<?xml version="1.0" encoding="utf-8"?><BD>
@@ -62,6 +63,16 @@ def test_later_runs_date_new_rows_and_keep_delisted_ones():
     assert by_name["下架商品"]["last_seen"] == "2026-12-09"
 
 
+def test_product_back_after_missing_the_first_run_keeps_its_old_date():
+    # Codex on #150: delisted on the bootstrap day, relisted later, it must not
+    # look new; the calorie cache still remembers when it was first listed.
+    existing = [row("全家", "一直都在", "2026-10-01")]
+    fetched = [CatalogItem("全家", "回來的商品", None, None)]
+    history = [{"brand": "全家", "official_name": "回來的商品", "first_seen": "2026-10-03"}]
+    rows = merge_catalog(existing, fetched, [], history, "2026-12-10")
+    assert {r["official_name"]: r["first_seen"] for r in rows}["回來的商品"] == "2026-10-03"
+
+
 def test_new_products_window_history_start_and_delisting():
     rows = [
         row("全家", "上週新品", "2026-12-01"),
@@ -102,6 +113,19 @@ def test_new_payload_links_only_an_unambiguous_reviewed_product():
     linked = {item["name"]: item["productId"] for item in payload["items"]}
     assert linked == {"麻油雞飯糰": "7-11::麻油雞飯糰", "官網長名字的便當": "7-11::短名字便當", "兩個同名": None}
     assert payload["items"][0]["price"] == 49 and payload["items"][0]["kcal"] == 210
+
+
+def test_new_payload_serves_our_saved_photo_and_falls_back_to_the_original(tmp_path):
+    # The owner wants every new-product photo served from our own copy; a photo
+    # the chain has not put up yet must still fall back to its URL, not vanish.
+    saved = "https://www.7-11.com.tw/freshfoods/2_Light/images/light_1.png"
+    pending = "https://foodsafety.family.com.tw/product_img/003004.1536043.jpg"
+    (tmp_path / local_image_name(saved)).write_bytes(b"webp")
+    catalog = [row("7-11", "有存", "2026-12-05", image_url=saved),
+               row("全家", "沒存", "2026-12-04", image_url=pending),
+               row("全家", "沒照片", "2026-12-03")]
+    images = {item["name"]: item["image"] for item in build_new_payload([], catalog, {}, tmp_path)["items"]}
+    assert images == {"有存": f"images/new/{local_image_name(saved)}", "沒存": pending, "沒照片": None}
 
 
 def test_written_catalog_round_trips(tmp_path):
