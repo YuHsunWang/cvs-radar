@@ -29,15 +29,14 @@ function NewProductCard({ card }: { card: NewCard }) {
     .join(' · ')
   return (
     <article className="np-card">
-      <div className="np-photo">
-        {card.image ? (
-          // Hotlinked from the chain's own site; no copy of ours yet.
-          // eslint-disable-next-line @next/next/no-img-element
+      {/* No photo, no box: an empty square per card buried the text. */}
+      {card.image ? (
+        <div className="np-photo">
+          {/* Hotlinked from the chain's own site; no copy of ours yet. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={card.image} alt={card.name} loading="lazy" referrerPolicy="no-referrer" />
-        ) : (
-          <span className="np-nophoto">沒有官網照片</span>
-        )}
-      </div>
+        </div>
+      ) : null}
       <div className="np-body">
         <p className="np-meta">
           <span className="np-brand">{card.brand}</span>
