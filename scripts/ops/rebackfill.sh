@@ -278,9 +278,9 @@ if [ "$DO_COMMIT" = "1" ]; then
           data/labels/grounding_verdicts.csv \
           data/labels/official_kcal.csv \
           data/labels/official_nutrition.csv \
-          data/results.json web/public/data.json || die "git add"
-  # Created by the first YouTube run; `git add` of a missing path would abort the add.
-  for f in data/labels/youtube_reviews.csv data/labels/youtube_videos.csv; do
+          data/results.json web/public/data.json web/public/new.json || die "git add"
+  # Created by the first YouTube / catalogue run; `git add` of a missing path would abort the add.
+  for f in data/labels/youtube_reviews.csv data/labels/youtube_videos.csv data/labels/official_catalog.csv; do
     [ -f "$f" ] && git add "$f"
   done
   # The folder, not a file list: this also stages copies deleted by a takedown.

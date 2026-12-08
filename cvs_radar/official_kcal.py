@@ -154,17 +154,23 @@ def fetch_family_payload(timeout: float = 30.0) -> dict:
     return json.loads(body)
 
 
-def fetch_all(delay: float = 1.0, timeout: float = 30.0) -> list[OfficialItem]:
-    """Fetch both catalogues; raise if either comes back empty."""
+def fetch_payloads(delay: float = 1.0, timeout: float = 30.0) -> tuple[list[bytes], dict]:
+    """The raw 7-11 category feeds and FamilyMart catalogue, fetched once a day."""
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
-    seven: list[OfficialItem] = []
+    seven: list[bytes] = []
     for category in SEVEN_CATEGORIES:
         response = session.get(SEVEN_URL.format(category=category), timeout=timeout)
         response.raise_for_status()
-        seven.extend(parse_seven_xml(response.content))
+        seven.append(response.content)
         time.sleep(delay)
-    family = parse_family_list(fetch_family_payload(timeout))
+    return seven, fetch_family_payload(timeout)
+
+
+def parse_all(seven_payloads: list[bytes], family_payload: dict) -> list[OfficialItem]:
+    """Calorie rows from both catalogues; raise if either has none."""
+    seven = [item for payload in seven_payloads for item in parse_seven_xml(payload)]
+    family = parse_family_list(family_payload)
     # An empty catalogue means the endpoint changed shape, not that every
     # product vanished; failing here keeps yesterday's cache untouched.
     for brand, items in (("7-11", seven), ("全家", family)):

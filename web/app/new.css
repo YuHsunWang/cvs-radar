@@ -1,0 +1,12 @@
+/* New-products page (/new/). Reuses the homepage's cards and header from shelf.css. */
+.np-page .sl-sign .sl-theme-toggle { margin-left: auto; }
+.np-brands { margin: 18px 0 0; }
+.np-week { margin-top: 22px; }
+.np-week-title { margin: 0 2px; font-size: 15px; font-weight: 700; color: var(--sl-ink); }
+.np-week .sl-shelf { margin-top: 10px; }
+/* The empty score box says 未評 in words, smaller than a number. */
+.sl-score.np-unrated { font-size: 15px; font-weight: 700; letter-spacing: 0; }
+@media (max-width: 640px) {
+  .np-brands { margin-top: 14px; }
+  .np-week { margin-top: 18px; }
+}

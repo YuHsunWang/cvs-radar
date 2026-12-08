@@ -22,6 +22,9 @@ PTT_POST = re.compile(r"https://www\.ptt\.cc/bbs/CVS/M\.\d+\.A\.[0-9A-F]+\.html"
 # deleted or hotlink-blocked original cannot blank a card. Served from web/public.
 IMAGES_DIR = Path(__file__).resolve().parent / "public" / "images"
 LOCAL_SRC = re.compile(r"images/[0-9a-f]{16}\.webp")
+# New-products photos (web/public/new.json). Kept apart because the reviewed-photo
+# sweep above deletes any file in IMAGES_DIR it does not know; these are never deleted.
+NEW_IMAGES_DIR = IMAGES_DIR / "new"
 
 
 def local_image_name(image_url: str) -> str:

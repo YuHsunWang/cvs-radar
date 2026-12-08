@@ -21,14 +21,15 @@ if str(ROOT) not in sys.path:
 
 from cvs_radar.app_helpers import consensus_distribution, volume_label  # noqa: E402
 from cvs_radar.config import SCORING  # noqa: E402
-from cvs_radar.official_kcal import load_lookup as load_kcal_lookup  # noqa: E402
+from cvs_radar.official_catalog import NEW_WINDOW_DAYS, catalog_key, load_catalog, new_products  # noqa: E402
+from cvs_radar.official_kcal import load_lookup as load_kcal_lookup, load_matches, load_official  # noqa: E402
 from cvs_radar.official_nutrition import NUTRIENTS, load_nutrition_lookup  # noqa: E402
 from cvs_radar.scoring.compute import _classify, _confidence  # noqa: E402
 from cvs_radar.product_categories import resolve_category  # noqa: E402
 from cvs_radar.scoring._common import _FULL_URL_RE  # noqa: E402
 from cvs_radar.store import load_results  # noqa: E402
 from cvs_radar.youtube_reviews import load_reviews as load_youtube_reviews, public_review  # noqa: E402
-from web.product_images import PTT_POST, load_product_images, valid_image  # noqa: E402
+from web.product_images import NEW_IMAGES_DIR, PTT_POST, load_product_images, local_image_name, valid_image  # noqa: E402
 
 
 PRODUCT_OVERRIDES_PATH = ROOT / "data" / "labels" / "product_overrides.csv"
@@ -641,9 +642,10 @@ def valid_nutrition(nutrition: Any) -> bool:
     )
 
 
-def write_json_atomic(output: Path, payload: dict[str, Any]) -> None:
+def write_json_atomic(output: Path, payload: dict[str, Any], validate: bool = True) -> None:
     """Flush a complete payload to a sibling temp file, then atomically publish it."""
-    validate_payload(payload)
+    if validate:
+        validate_payload(payload)
     output.parent.mkdir(parents=True, exist_ok=True)
     temp_path: Path | None = None
     try:
@@ -660,6 +662,53 @@ def write_json_atomic(output: Path, payload: dict[str, Any]) -> None:
         if temp_path is not None:
             temp_path.unlink(missing_ok=True)
         raise
+
+
+def build_new_payload(
+    products: list[dict[str, Any]],
+    catalog: list[dict[str, str]],
+    matches: dict[str, dict[str, str]],
+    images_dir: Path = NEW_IMAGES_DIR,
+) -> dict[str, Any]:
+    """The new-products page: catalogue rows first seen recently, each linked
+    to the reviewed product of the same name when exactly one exists. A photo
+    we saved (scripts/download_product_images.py) is served instead of the
+    chain's own URL."""
+    by_name: dict[tuple[str, str], set[str]] = {}
+    for product in products:
+        by_name.setdefault(catalog_key(product["brand"], product["productName"]), set()).add(product["id"])
+    ids = {product["id"] for product in products}
+    for product_id, match in matches.items():
+        brand = product_id.split("::", 1)[0]
+        if match["verdict"] == "same" and product_id in ids:
+            by_name.setdefault(catalog_key(brand, match["official_name"]), set()).add(product_id)
+    as_of, rows = new_products(catalog)
+    items = []
+    for row in rows:
+        linked = by_name.get(catalog_key(row["brand"], row["official_name"]), set())
+        items.append({
+            "brand": row["brand"],
+            "name": row["official_name"],
+            "price": int(row["price"]) if row.get("price") else None,
+            "kcal": int(row["kcal"]) if row.get("kcal") else None,
+            "image": new_image(row.get("image_url") or None, images_dir),
+            "firstSeen": row["first_seen"],
+            "productId": next(iter(linked)) if len(linked) == 1 else None,
+        })
+    return {"asOf": as_of, "windowDays": NEW_WINDOW_DAYS, "items": items}
+
+
+def new_image(url: str | None, images_dir: Path) -> str | None:
+    if url and (images_dir / local_image_name(url)).is_file():
+        return f"images/new/{local_image_name(url)}"
+    return url
+
+
+def write_new_json(output: Path, payload: dict[str, Any]) -> None:
+    for item in payload["items"]:
+        if set(item) != {"brand", "name", "price", "kcal", "image", "firstSeen", "productId"}:
+            raise ValueError(f"new.json item has unexpected fields: {sorted(item)}")
+    write_json_atomic(output, payload, validate=False)
 
 
 def main(
@@ -708,6 +757,12 @@ def main(
 
     write_json_atomic(output, payload)
     print(f"Wrote {len(payload['products'])} products to {output.relative_to(ROOT)}")
+    # Before the catalogue's first run, the calorie cache is the only history.
+    catalog = load_catalog()
+    new_payload = build_new_payload(products, load_official() if catalog is None else catalog, load_matches())
+    new_output = output.with_name("new.json")
+    write_new_json(new_output, new_payload)
+    print(f"Wrote {len(new_payload['items'])} new products to {new_output.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
