@@ -1108,6 +1108,22 @@ body:has(.sl-page:not(.ss-page)) { overflow-x: clip; }
   .sl-theme-toggle:hover { background: rgba(127, 127, 127, 0.18); }
 }
 .ss-sign-actions { display: flex; flex: none; align-items: center; gap: 6px; }
+/* Header link to the new-products page; sized like the icon buttons beside it. */
+.sl-newlink {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 44px;
+  padding: 0 10px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .sl-newlink:hover { background: rgba(127, 127, 127, 0.18); }
+}
 
 /* ---- hero line under the header ---- */
 .sl-hero { margin: 18px 2px 0; }

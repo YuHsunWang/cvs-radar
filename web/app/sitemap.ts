@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const { products } = parseDataPayload(readFileSync(join(process.cwd(), 'public', 'data.json'), 'utf8'))
   return [
     { url: siteUrl.href },
+    { url: new URL('new/', siteUrl).href },
     ...pageProducts(products).map((product) => ({
       // The path is relative so it lands under the site URL's own path.
       url: new URL(productPagePath(product).slice(1), siteUrl).href,

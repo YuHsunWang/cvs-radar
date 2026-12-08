@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Refresh data/labels/official_kcal.csv from the 7-11 and FamilyMart catalogues.
 
+The same fetch also refreshes data/labels/official_catalog.csv (every listed
+product with its price and photo, for the new-products page).
+
 Run once a day by scripts/ops/rebackfill.sh. On any fetch error it exits
 non-zero and leaves the CSV untouched, so the site keeps yesterday's figures.
 
@@ -24,9 +27,18 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from cvs_radar.official_catalog import (  # noqa: E402
+    OFFICIAL_CATALOG_PATH,
+    load_catalog,
+    merge_catalog,
+    parse_family_catalog,
+    parse_seven_catalog,
+    write_catalog,
+)
 from cvs_radar.official_kcal import (  # noqa: E402
     OFFICIAL_KCAL_PATH,
-    fetch_all,
+    fetch_payloads,
+    parse_all,
     load_lookup,
     load_matches,
     load_official,
@@ -73,7 +85,10 @@ def main() -> int:
         return write_candidates(args.candidates)
 
     try:
-        fetched = fetch_all(delay=args.delay)
+        seven_payloads, family_payload = fetch_payloads(delay=args.delay)
+        fetched = parse_all(seven_payloads, family_payload)
+        catalog = [item for payload in seven_payloads for item in parse_seven_catalog(payload)]
+        catalog += parse_family_catalog(family_payload)
     except Exception as exc:
         print(f"[official-kcal] FAILED, cache unchanged: {exc}", file=sys.stderr)
         return 1
@@ -81,6 +96,10 @@ def main() -> int:
     before = load_official()
     rows = merge_official(before, fetched, today)
     write_official(rows)
+    catalog_before = load_catalog()
+    catalog_rows = merge_catalog(catalog_before, catalog, fetched, before, today)
+    write_catalog(catalog_rows)
+    print(f"[official-catalog] fetched {len(catalog)} rows; cache {len(catalog_before or [])} -> {len(catalog_rows)} -> {OFFICIAL_CATALOG_PATH.relative_to(ROOT)}")
     print(f"[official-kcal] fetched {len(fetched)} rows; cache {len(before)} -> {len(rows)} -> {OFFICIAL_KCAL_PATH.relative_to(ROOT)}")
     return 0
 
