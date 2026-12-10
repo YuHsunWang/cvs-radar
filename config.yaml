@@ -419,7 +419,7 @@ PRODUCT_CATEGORIES:
 # own spoken verdict is used, summarised in our words; comments are never read.
 YOUTUBE:
   lookback_days: 30
-  max_videos_per_run: 3
+  max_videos_per_run: 10
   channels:
     - {id: "UCuggN8RzbtpxFSd6LHCeXew", name: "那個女生 Kiki"}
     - {id: "UChDYtWoZDndUFoVSyEzx_og", name: "厭世甜點店"}
