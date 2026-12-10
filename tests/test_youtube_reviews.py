@@ -66,7 +66,7 @@ def test_two_videos_on_one_new_product_make_one_card() -> None:
 def test_names_differing_only_in_case_keep_every_review_on_one_card() -> None:
     # Each channel spells the brand its own way; dropping one creator's review
     # would silently misreport what YouTubers said.
-    rows = [row(product_name="Homeal咖哩飯"), row(video_id="t2xVd60iicM", video_date="2026-10-18", product_name="HOMEAL咖哩飯")]
+    rows = [row(product_name="Homeal咖哩飯"), row(video_id="t2xVd60iicM", channel="厭世甜點店", video_date="2026-10-18", product_name="HOMEAL咖哩飯")]
     products = build_data.attach_youtube_reviews([], rows)
     assert len(products) == 1 and len(products[0]["youtube"]) == 2
     assert products[0]["latestDate"] == "2026-10-18"
@@ -84,7 +84,7 @@ def test_an_override_merge_keeps_the_newest_video_date() -> None:
     # The date filter reads latestDate; an older date would hide a card whose
     # newest review falls inside the chosen range.
     overrides = {"全家::舊名": {"productName": "冰心可可脆絲蛋糕"}}
-    rows = [row(), row(video_id="t2xVd60iicM", video_date="2026-11-18", product_name="舊名")]
+    rows = [row(), row(video_id="t2xVd60iicM", channel="厭世甜點店", video_date="2026-11-18", product_name="舊名")]
     products = build_data.attach_youtube_reviews([], rows, overrides)
     assert len(products) == 1 and len(products[0]["youtube"]) == 2
     assert products[0]["latestDate"] == "2026-11-18"
@@ -230,3 +230,17 @@ def test_english_or_missing_captions_fall_back_to_whisper(monkeypatch: pytest.Mo
 
     monkeypatch.setattr(yt.subprocess, "run", lambda cmd, **_: subprocess.CompletedProcess(cmd, 0, "", ""))
     assert yt.captions({"video_id": "x", "duration": 600}) is None
+
+
+def test_a_channel_that_reviewed_a_product_twice_shows_only_its_latest_take() -> None:
+    # Two videos years apart read as a duplicate on the card, and the old one may
+    # describe a recipe that has since changed; the newest verdict stands.
+    rows = [
+        row(video_id="24hjAj5YRQk", video_date="2025-01-21", summary="舊的看法"),
+        row(video_id="YYDGKYbxkGA", video_date="2026-11-18", summary="新的看法"),
+        row(video_id="t2xVd60iicM", channel="厭世甜點店", video_date="2026-10-18"),
+    ]
+    products = build_data.attach_youtube_reviews([], rows)
+    reviews = products[0]["youtube"]
+    assert [(r["channel"], r["summary"]) for r in reviews if r["channel"] == "那個女生 Kiki"] == [("那個女生 Kiki", "新的看法")]
+    assert [r["channel"] for r in reviews] == ["那個女生 Kiki", "厭世甜點店"]

@@ -153,6 +153,7 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
   const [sheetSection, setSheetSection] = useState('category')
   const sheetBody = useRef<HTMLDivElement>(null)
   const inlineControls = useRef<HTMLDivElement>(null)
+  const viewportProbe = useRef<HTMLDivElement>(null)
   // Drag-to-dismiss: track finger offset while dragging the sheet's grab handle.
   const [dragY, setDragY] = useState(0)
   const [dragging, setDragging] = useState(false)
@@ -269,6 +270,37 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
   useEffect(() => {
     setDataStale(isDataStale(initialPayload.generatedAt))
   }, [initialPayload.generatedAt])
+
+  // iOS home-screen apps can keep the layout viewport short after the keyboard
+  // closes, leaving bottom-fixed UI stranded mid-screen. Measure the gap between
+  // the layout bottom (a fixed probe) and what is actually visible, and shift by it.
+  useEffect(() => {
+    const vv = window.visualViewport
+    const probe = viewportProbe.current
+    if (!vv || !probe) return
+    let frame = 0
+    const sync = () => {
+      frame = 0
+      const shift = Math.abs(vv.scale - 1) < 0.01
+        ? Math.round(vv.offsetTop + vv.height - probe.getBoundingClientRect().top)
+        : 0
+      document.documentElement.style.setProperty('--sl-vv-shift', `${shift}px`)
+    }
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(sync) }
+    sync()
+    vv.addEventListener('resize', schedule)
+    vv.addEventListener('scroll', schedule)
+    window.addEventListener('scroll', schedule, { passive: true })
+    window.addEventListener('focusout', schedule)
+    return () => {
+      cancelAnimationFrame(frame)
+      vv.removeEventListener('resize', schedule)
+      vv.removeEventListener('scroll', schedule)
+      window.removeEventListener('scroll', schedule)
+      window.removeEventListener('focusout', schedule)
+      document.documentElement.style.removeProperty('--sl-vv-shift')
+    }
+  }, [])
 
   // Lock body scroll and wire Escape-to-close while the filter sheet is open.
   useEffect(() => {
@@ -758,6 +790,7 @@ export default function ShelfExplorer({ initialPayload }: ShelfExplorerProps) {
       </footer>
 
       {/* Mobile only: floating filter button + bottom sheet. */}
+      <div className="sl-vv-probe" ref={viewportProbe} aria-hidden="true" />
       <button
         type="button"
         className="sl-fab"
