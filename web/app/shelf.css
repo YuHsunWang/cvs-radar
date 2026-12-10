@@ -558,8 +558,10 @@ body:has(.sl-page:not(.ss-page)) { overflow-x: clip; }
 
 /* ---- mobile: floating filter button + bottom sheet ---- */
 .sl-fab { display: none; }
-.sl-fab { transition: transform 100ms ease-out; }
-.sl-fab:active { transform: scale(0.96); }
+.sl-fab { transition: transform 100ms ease-out; transform: translateY(var(--sl-vv-shift, 0px)); }
+.sl-fab:active { transform: translateY(var(--sl-vv-shift, 0px)) scale(0.96); }
+/* Marks the layout viewport's bottom edge; see the --sl-vv-shift effect. */
+.sl-vv-probe { position: fixed; left: 0; bottom: 0; width: 0; height: 0; pointer-events: none; visibility: hidden; }
 .sl-sheet-backdrop { display: none; }
 
 @media (max-width: 640px) {
@@ -628,6 +630,7 @@ body:has(.sl-page:not(.ss-page)) { overflow-x: clip; }
   .sl-sheet-backdrop {
     position: fixed;
     inset: 0;
+    bottom: calc(-1 * var(--sl-vv-shift, 0px));
     z-index: 50;
     display: flex;
     align-items: flex-end;

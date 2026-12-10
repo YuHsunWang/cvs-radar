@@ -427,7 +427,12 @@ def attach_youtube_reviews(
                     existing["latestDate"] = max(existing["latestDate"], product["latestDate"])
                 product = existing
         reviews = [*product.get("youtube", []), *(public_review(row) for row in group)]
-        product["youtube"] = sorted(reviews, key=lambda review: review["date"], reverse=True)
+        newest_first = sorted(reviews, key=lambda review: review["date"], reverse=True)
+        # One entry per channel: a channel that reviewed it twice shows only its latest take.
+        latest: dict[str, dict[str, Any]] = {}
+        for review in newest_first:
+            latest.setdefault(review["channel"], review)
+        product["youtube"] = list(latest.values())
     return out
 
 
