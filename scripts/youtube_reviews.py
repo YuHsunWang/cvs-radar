@@ -13,6 +13,8 @@ repo. Any failure leaves the CSVs as they were, and the cron treats this step as
 optional, so the PTT publish never waits on YouTube.
 
 Env overrides: MODEL RUNNER YOUTUBE_ENV CACHE MAX_VIDEOS LOOKBACK_DAYS (a one-off backfill)
+  WHISPER_DEVICE WHISPER_COMPUTE (default cpu/int8; "cuda" needs the nvidia-cublas/cudnn
+  wheels on LD_LIBRARY_PATH)
 """
 
 from __future__ import annotations
@@ -217,7 +219,11 @@ def transcript(video: dict) -> Path:
     os.environ.setdefault("HF_HUB_OFFLINE", "1")
     from faster_whisper import WhisperModel
 
-    model = WhisperModel("medium", device="cpu", compute_type="int8")
+    model = WhisperModel(
+        "medium",
+        device=os.environ.get("WHISPER_DEVICE", "cpu"),
+        compute_type=os.environ.get("WHISPER_COMPUTE", "int8"),
+    )
     segments, _info = model.transcribe(str(audio), language="zh", vad_filter=True, beam_size=5, initial_prompt=WHISPER_PROMPT)
     lines = [f"{int(s.start) // 60}:{int(s.start) % 60:02d} {s.text.strip()}" for s in segments]
     tmp = out.with_suffix(".tmp")
