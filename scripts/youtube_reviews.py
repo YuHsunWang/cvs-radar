@@ -46,6 +46,16 @@ CACHE = Path(os.environ.get("CACHE", Path.home() / ".cache/cvs-radar/youtube"))
 PROMPTS = ROOT / "scripts" / "prompts"
 CVS_TITLE = re.compile(r"超商|便利商店|7-?11|小七|711|全家|萊爾富|OK超商|FamilyMart|7-Eleven", re.I)
 FOREIGN_TITLE = re.compile(r"日本|韓國|Lawson|羅森|泰國|香港")
+# Titles that never carry a product verdict, measured on the 2026-12 backfill
+# (351 videos), so they are skipped before spending a Codex pass:
+#   lucky-bag unboxings review the bag, not food (30 empty, 4 with verdicts);
+#   food-safety exposés ("真相", "內幕", ...) argue, they do not taste (17 empty, 0 lost);
+#   "全家" meaning "the whole family", not FamilyMart (20 empty, 0 lost).
+SKIP_TITLE = re.compile(
+    r"福袋"
+    r"|真相|內幕|黑幕|套路|陰謀|騙|千萬別|代價|化學|食安|為什麼|為何|踩雷|地雷|塌房|致癌"
+    r"|全家(?:一起|出動|都|第一次|福|包棟|人|大小)|給全家|全家吃"
+)
 WHISPER_PROMPT = "以下是繁體中文的超商新品開箱影片，提到7-11、全家、萊爾富的商品、價格和好不好吃。"
 # Creator-uploaded tracks only, in preference order. YouTube's automatic tracks
 # are no use here: on these channels the "-orig" track is English and the
@@ -81,7 +91,7 @@ def iso_seconds(duration: str) -> int:
 
 
 def is_cvs_title(title: str) -> bool:
-    return bool(CVS_TITLE.search(title)) and not FOREIGN_TITLE.search(title)
+    return bool(CVS_TITLE.search(title)) and not FOREIGN_TITLE.search(title) and not SKIP_TITLE.search(title)
 
 
 def new_videos(key: str, seen: set[str], lookback_days: int) -> list[dict]:

@@ -244,3 +244,16 @@ def test_a_channel_that_reviewed_a_product_twice_shows_only_its_latest_take() ->
     reviews = products[0]["youtube"]
     assert [(r["channel"], r["summary"]) for r in reviews if r["channel"] == "那個女生 Kiki"] == [("那個女生 Kiki", "新的看法")]
     assert [r["channel"] for r in reviews] == ["那個女生 Kiki", "厭世甜點店"]
+
+
+@pytest.mark.parametrize("title, keep", [
+    ("7-11 二月新品開箱 | 提拉米蘇", True),
+    ("全家PABLO聯名新品開箱 | 起司+蜜桃好搭", True),
+    ("2024全家福袋「卡通福袋」11款全系列開箱", False),  # reviews the bag, not food
+    ("為什麼7-11熱狗永遠Q彈不壞？食安內幕一次扒", False),  # exposé, no tasting
+    ("（日常）全家一起去看牙醫", False),  # 全家 = the whole family
+    ("日本7-11必買零食", False),
+])
+def test_is_cvs_title_skips_titles_without_verdicts(title, keep):
+    from scripts.youtube_reviews import is_cvs_title
+    assert is_cvs_title(title) is keep
